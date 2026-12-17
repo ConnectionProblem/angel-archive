@@ -51,7 +51,9 @@
       first stage or doing maintenance.
     </div>
 
-    <h2 id="input-pressure">Input pressure by generation</h2>
+    <h2>Stock settings — WDP/APS</h2>
+
+    <h3 id="input-pressure">Input pressure by generation</h3>
     <div class="table-scroll">
       <table>
         <thead><tr><th>Model</th><th>Ideal input</th><th>Limits / notes</th><th>Source manual</th></tr></thead>
@@ -78,21 +80,21 @@
       </table>
     </div>
 
-    <h2>LPR &amp; volumizers</h2>
+    <h3>LPR &amp; volumizers</h3>
     <ul>
       <li><strong>LPR (low-pressure regulator):</strong> controls the pneumatic cycle; sits in the left-hand chamber at the front of the body. LED-era adjustment is by shims — each shim ≈ 2.5 psi (0.17 bar), target 80–90 psi. G7-era spec: 65 psi (4.5 bar) output at 350 psi at the second stage. Later manuals include an LPR pressure test.</li>
       <li><strong>Volumizers:</strong> front-mounted accessories that trim working pressure for specific performance. The Euro/Fly volumizer drops working pressure to roughly 150 psi; the Angel 4 offered three volumizer sizes.</li>
       <li><strong>Mini-reg:</strong> the marker's internal second stage, controlling velocity and gas pressure. Thread interface follows ASTM industry standards.</li>
     </ul>
 
-    <h2>Velocity</h2>
+    <h3>Velocity</h3>
     <ul>
       <li>Maximum <strong>300 fps</strong> — the manuals are explicit: never shoot above it. Chronograph before every session.</li>
       <li>LED-era adjustment: screw on the front grip, <strong>3 mm Allen key</strong>; clockwise to decrease. <strong>Allow at least four shots</strong> after any change for the system to re-stabilise at the new regulated pressure.</li>
       <li>Later platforms adjust velocity via the front regulator/mini-reg per their manual procedure.</li>
     </ul>
 
-    <h2>Dwell</h2>
+    <h3>Dwell</h3>
     <p>
       Dwell is valve opening time. Per the manuals: <strong>longer dwell</strong> uses more gas,
       generates more noise and pressure variables, but tolerates poor paint, temperature and
@@ -113,7 +115,7 @@
       </table>
     </div>
 
-    <h2>Angel One factory defaults</h2>
+    <h3>Angel One factory defaults</h3>
     <div class="table-scroll">
       <table>
         <thead><tr><th>Setting</th><th>Default</th></tr></thead>
@@ -134,7 +136,7 @@
       from 0.25 to 5 ms.
     </p>
 
-    <h2>Firing modes</h2>
+    <h3>Firing modes</h3>
     <p>
       The Angel One manual lists the full mode tree: <strong>PSP, Millennium, XBall/NXL, CFOA,
       Full Auto, Demo, Custom, Semi, Breakout, Soft breakout, Hard breakout, Ramp</strong>.
@@ -151,13 +153,68 @@
       <li><strong>Eye care:</strong> clean the eye windows regularly; every late-era board has an Angel Eye test (pass/fail) and the manuals include sensor removal/replacement and ribbon-removal procedures.</li>
     </ul>
 
-    <h2>IR team sync (IR3)</h2>
+    <h3>IR team sync (IR3)</h3>
     <p>
       In SAFE mode, one marker's settings can be <strong>sent</strong> to or <strong>fetched</strong>
       from another over infrared — dial in once, beam it to the squad. PIN locking/unlocking keeps
       tournament configurations private. (Note: the IR port carries settings, not firmware; the
       Angel One's USB port is the platform's only documented firmware-update path — software v2.7.)
     </p>
+
+    <h2>Aftermarket board settings — by maker</h2>
+    <p>The customizer era produced its own boards with programming languages of their own. Each maker's settings and mode sets, consolidated from the manuals on the <a href="boards.html">boards page</a>.</p>
+
+    <h3>Predator Electronics</h3>
+    <p>
+      Predator boards share a trigger-click register language: enter programming by turning the board on
+      with the trigger held, then pull the trigger once per register — register 2 is MROF, register 5 the
+      ramping rate of fire, register 6 the ramping shot count, register 11 the eyes-off MROF option, and
+      register 1 the firing mode. The board reboots once a mode is selected, so set the mode last.
+    </p>
+    <ul>
+      <li><strong>FRM (LCD generation):</strong> LED states — teal ball in breech, blue none, red flashing eyes off, green program mode; DIP 1 anti-bolt-stick, DIP 2 tournament lock.</li>
+      <li><strong>Panther (IR3 / Speed / A4):</strong> DIP 1 ABS raises bolt-forward duration after 15 s of non-use (the first shot may run hotter); eye-sensitivity dips with 1 the most sensitive and fastest; modes 1–4 selected by DIPs 2 and 3; DIP 4 enters configuration mode for trigger bounce, bolt-forward duration and eyes-off ROF; DIP 4 off to exit.</li>
+      <li><strong>V4 / 10.2:</strong> the Predator line for Angel V4 boards.</li>
+      <li><strong>Morlock:</strong> fourteen firing modes — Semi, Auto Response, Full Auto, Smooth Ramp, Assisted Ramp, Fast Ramping, Triplet Shot Ramping, PSP1–3, NXL, Breakout, OMFG and NXL Breakout; the global ROF register caps eyes-on MROF in every mode; electronic and mechanical anti-bounce adjust separately; dwell is set as bolt-forward duration.</li>
+    </ul>
+
+    <h3>Virtue</h3>
+    <p>
+      Virtue OLED boards program by holding the trigger at power-on: trigger taps step forward, power-button
+      taps step back, holding edits, and values save two seconds after release — the screen confirms
+      “Settings Saved” at power-off.
+    </p>
+    <ul>
+      <li><strong>Settings:</strong> player profiles across four memory banks, firing mode, maximum ROF in 0.1 s steps (default “Max”), eyes-malfunction ROF in 0.1 s steps, and dwell in 0.1 ms steps with per-marker defaults.</li>
+      <li><strong>Dwell tech note:</strong> some markers measure dwell in half-milliseconds — on those a 6 ms setting is entered as 12.</li>
+      <li><strong>DM4/5 upgrade chip:</strong> seven fire modes on the Dye DM platforms, kept as a chip-level reference.</li>
+    </ul>
+
+    <h3>Musashi / Tadao</h3>
+    <ul>
+      <li><strong>Angel Force Tadao G7 board (Musashi 7 software):</strong> twelve firing modes — semi unlimited and semi adjustable, PSP auto-response, PSP mild and max ramping with adjustable ramp start, PSP Z-burst, NXL full-auto, auto-response, mild ramping, max ramping, Z-burst and full-auto. AMB (anti-mechanical bounce) defaults to 2 on a 1–5 scale (1 = off) and acts in the two semi modes only; a test mode dry-fires against the eyes and reports peak ROF by LED colour (red under 10 bps through white at 25 and above); a CPF setting buffers the first shot at 0–90% of the firing cycle.</li>
+      <li><strong>Musashi 6 DM4/5/C:</strong> the Dye DM-platform chip reference.</li>
+    </ul>
+
+    <h3>MOJO</h3>
+    <ul>
+      <li><strong>Platforms:</strong> upgrade board for the Angel A1 and A1 Fly — full-colour OLED, micro-switch activation, USB upgradability, super-fast boot.</li>
+      <li><strong>Modes:</strong> Custom, Auto, Demo, Semi (default), Millennium, PSP.</li>
+      <li><strong>Ramp parameters:</strong> start delay, kick-in, drop-out, ramp reset and max burst, with dwell adjustable in 0.1 ms steps. Selecting a preset does not touch Max ROF — set Max ROF separately to stay tournament legal.</li>
+      <li><strong>Home screen:</strong> battery level, fire mode, eye status, set MROF and peak actual ROF.</li>
+    </ul>
+
+    <h3>Hyperdrive Engage</h3>
+    <ul>
+      <li><strong>Modes:</strong> live mode with paintball detection; training mode simulates the current mode with limited air and reduced sound; demonstration mode fires at full dwell without paint — both hold a breech-occupancy safety.</li>
+      <li><strong>Settings:</strong> MROF on and MROF off caps, dwell (per the marker's own manual), and ABS, which adds dwell after idle — raise it if the first shot runs cold.</li>
+      <li><strong>Indicators:</strong> a yellow LED signals an eyes or bolt-cycle fault; the battery blink warns before drop-off; holding power at boot recalls the recorded ROF, trigger while displayed to reset.</li>
+    </ul>
+
+    <h3>Lucky Ace</h3>
+    <ul>
+      <li><strong>Eye modes:</strong> eyes-on normal fire; an eyes-off mode holds a separate eyes-off ROF cap and switches the LED blue; a forced shot fires once against the eyes on a 1/3 s trigger hold; training mode halves dwell and refuses to fire with a ball in the breech.</li>
+    </ul>
 
     <h2>A sensible tuning order</h2>
     <ol>
@@ -185,7 +242,7 @@
     <p class="footer-brand">ANGEL//ARCHIVE</p>
     <div class="sources">
       <h4>Sources</h4>
-      <p>Extracted from the WDP/APS operator's manuals held as archive copies (see the <a href="manuals.html">manuals page</a>). Service intervals and figures: always defer to your own marker's manual.</p>
+      <p>Extracted from the WDP/APS operator's manuals held as archive copies (see the <a href="manuals.html">manuals page</a>). Aftermarket board settings consolidated from the Predator FRM / Panther / Morlock manuals, Virtue OLED manual, Musashi M7 manual, MOJO board manual, Hyperdrive Engage manual and Lucky Ace chip instructions (archive copies, <a href="boards.html">boards page</a>). Service intervals and figures: always defer to your own marker's manual.</p>
     </div>
     <p>An unofficial, fan-maintained documentation project for the WDP / APS Angel paintball markers. Not affiliated with WDP Paintball Ltd, Angel Paintball Sports, or any successor company. Manufacturer manuals remain the property of WDP/APS; the copies hosted in the manuals/ folder were supplied by an archive contributor for preservation.</p>
     <p class="footer-meta">STATIC SITE · NO BUILD STEP · GITHUB PAGES READY · LAST RESEARCH PASS: DEC 2026</p>
