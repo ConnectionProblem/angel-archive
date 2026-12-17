@@ -55,31 +55,31 @@
 
     <h3 id="input-pressure">Per-marker settings — HPR · LPR · dwell</h3>
     <p>
-      Every marker's pressure and timing settings in one place: HPR / first-stage input, the LPR spec with
-      its shim size, and the dwell range — each as printed in that marker's manual.
+      Every marker's pressure and timing settings in one place: HPR / first-stage input, the recommended
+      LPR output, and the dwell range — each as printed in that marker's manual.
     </p>
     <div class="table-scroll">
       <table>
-        <thead><tr><th>Marker</th><th>HPR / input (first stage)</th><th>LPR output @ test input · shims</th><th>Dwell</th><th>Notes</th></tr></thead>
+        <thead><tr><th>Marker</th><th>HPR / input (first stage)</th><th>LPR (recommended output @ test input)</th><th>Dwell</th><th>Notes</th></tr></thead>
         <tbody>
-          <tr class="gen-row"><th colspan="5">Generation 1 · V6 / LED · 1996–97</th></tr>
+          <tr class="gen-row"><th colspan="5">V6 / LED · 1996–97</th></tr>
           <tr><td>V6 (1996)</td><td class="num">—</td><td>—</td><td>—</td><td>Prototype generation; no surviving manual figures.</td></tr>
-          <tr><td>Angel LED (1997)</td><td class="num">800–850 psi (55–59 bar)</td><td>80–90 psi · shims ≈ 2.5 psi (0.17 bar)</td><td>No dwell adjustment in the manual</td><td>High-pressure era; early manuals carry inconsistent psi/bar annotations — confirm settings with a gauge.</td></tr>
-          <tr class="gen-row"><th colspan="5">Generation 2 · LCD · 1999</th></tr>
-          <tr><td>Angel LCD (1999)</td><td class="num">800–850 psi (55–59 bar)</td><td>Not stated in the surviving manual</td><td>10–24 ms · optimum 14 ms (internal menu)</td><td>Settings live in non-volatile memory and survive a flat battery.</td></tr>
-          <tr class="gen-row"><th colspan="5">Generation 3 · IR3 / Speed 03–04 · c. 2002–04</th></tr>
-          <tr><td>Angel IR3 (c. 2002)</td><td class="num">700 psi (48 bar)</td><td>95 psi (6.6 bar) @ 500 psi second stage · shims ≈ 3.5 psi (0.2 bar)</td><td>10–24 ms</td><td>C.O.P.S. 20 sensitivity levels; use a first stage such as the Angel A.I.R.</td></tr>
-          <tr><td>Speed 03 / 04 (2003–04)</td><td class="num">400 psi (27.5 bar)</td><td>82 psi (5.7 bar) @ 350 psi second stage · shims ≈ 5 psi (0.35 bar)</td><td>8–19 ms</td><td>The LP platform standard begins here; Sensi feed detection.</td></tr>
-          <tr class="gen-row"><th colspan="5">Generation 4 · A4 family / Speed 05 / Euro · 2004–05</th></tr>
-          <tr><td>Angel 4 / 4 Fly (2004–05)</td><td class="num">400 psi (27.5 bar)</td><td>82 psi (5.7 bar) @ 350 · shims ≈ 5 psi (0.35 bar)</td><td>10–24 ms</td><td>Mini-reg deletable only for a high-flow, well-regulating first stage; A4 offered three volumizer sizes.</td></tr>
-          <tr><td>Euro Speed (2004)</td><td class="num">400 psi (27.5 bar)</td><td>82 psi (5.7 bar) @ 350 · shims ≈ 5 psi (0.35 bar)</td><td>7–18 ms</td><td>Volumizer option (~150 psi working pressure).</td></tr>
-          <tr><td>Speed 05 (2005)</td><td class="num">450 psi ideal · 850 psi (58 bar) max</td><td>No LPR section in the manual</td><td>7–12 ms</td><td>Do not exceed 850 psi input — watch high-pressure systems rated at 850 psi.</td></tr>
-          <tr class="gen-row"><th colspan="5">Generation 5 · G7 family / Speed 06 · 2005–06</th></tr>
-          <tr><td>G7 / G7 Fly (2005)</td><td class="num">400 psi (27.5 bar)</td><td>65 psi (4.5 bar) @ 350 · shims ≈ 2 psi (0.14 bar)</td><td>10–24 ms</td><td>LPR pressure test included in the manual's service tools list.</td></tr>
-          <tr><td>Speed 06 (2006)</td><td class="num">400 psi (27.5 bar)</td><td>No LPR section in the manual</td><td>7–12 ms</td><td>Angel A.I.R. first stage.</td></tr>
-          <tr class="gen-row"><th colspan="5">Generation 6 · A1 family / AR:K &amp; Sb · 2006–11</th></tr>
-          <tr><td>Angel One / One Fly (2006)</td><td class="num">400 psi (27.5 bar)</td><td>≈ 65 psi (4.5 bar) @ 350 · shims ≈ 2 psi (0.14 bar)</td><td>6–15 ms · default 11 · 0.5 ms steps</td><td>ABS 20 levels; dwell options gated by an internal lock button.</td></tr>
-          <tr><td>AR:K / A1 Fly Sb (c. 2010–11)</td><td class="num">450 psi ideal · 850 psi (58 bar) max</td><td>No LPR section in the manual</td><td>Menu-adjustable with debounce on the OLED</td><td>Dovetail ASA rail; the manual's safety line is 850 psi input maximum.</td></tr>
+          <tr><td>Angel LED (1997)</td><td class="num">800–850 psi</td><td>80–90 psi</td><td>No dwell adjustment in the manual</td><td>High-pressure era; early manuals carry inconsistent pressure annotations — confirm settings with a gauge.</td></tr>
+          <tr class="gen-row"><th colspan="5">LCD · 1999</th></tr>
+          <tr><td>Angel LCD (1999)</td><td class="num">800–850 psi</td><td>Not stated in the surviving manual</td><td>10–24 ms · optimum 14 ms (internal menu)</td><td>Settings live in non-volatile memory and survive a flat battery.</td></tr>
+          <tr class="gen-row"><th colspan="5">IR3 / Speed 03–04 · c. 2002–04</th></tr>
+          <tr><td>Angel IR3 (c. 2002)</td><td class="num">700 psi</td><td>95 psi @ 500 psi second stage</td><td>10–24 ms</td><td>C.O.P.S. 20 sensitivity levels; use a first stage such as the Angel A.I.R.</td></tr>
+          <tr><td>Speed 03 / 04 (2003–04)</td><td class="num">400 psi</td><td>82 psi @ 350 psi second stage</td><td>8–19 ms</td><td>The LP platform standard begins here; Sensi feed detection.</td></tr>
+          <tr class="gen-row"><th colspan="5">A4 family / Speed 05 / Euro · 2004–05</th></tr>
+          <tr><td>Angel 4 / 4 Fly (2004–05)</td><td class="num">400 psi</td><td>82 psi @ 350 psi second stage</td><td>10–24 ms</td><td>Mini-reg deletable only for a high-flow, well-regulating first stage; A4 offered three volumizer sizes.</td></tr>
+          <tr><td>Euro Speed (2004)</td><td class="num">400 psi</td><td>82 psi @ 350 psi second stage</td><td>7–18 ms</td><td>Volumizer option (~150 psi working pressure).</td></tr>
+          <tr><td>Speed 05 (2005)</td><td class="num">450 psi ideal</td><td>No LPR section in the manual</td><td>7–12 ms</td><td>PP3 9V battery; internal menus incl. loader type and battery status.</td></tr>
+          <tr class="gen-row"><th colspan="5">G7 family / Speed 06 · 2005–06</th></tr>
+          <tr><td>G7 / G7 Fly (2005)</td><td class="num">400 psi</td><td>65 psi @ 350 psi second stage</td><td>10–24 ms</td><td>LPR pressure test included in the manual's service tools list.</td></tr>
+          <tr><td>Speed 06 (2006)</td><td class="num">400 psi</td><td>No LPR section in the manual</td><td>7–12 ms</td><td>Angel A.I.R. first stage.</td></tr>
+          <tr class="gen-row"><th colspan="5">A1 family / AR:K &amp; Sb · 2006–11</th></tr>
+          <tr><td>Angel One / One Fly (2006)</td><td class="num">400 psi</td><td>≈ 65 psi @ 350 psi second stage</td><td>6–15 ms · default 11 · 0.5 ms steps</td><td>ABS 20 levels; dwell options gated by an internal lock button.</td></tr>
+          <tr><td>AR:K / A1 Fly Sb (c. 2010–11)</td><td class="num">450 psi ideal</td><td>No LPR section in the manual</td><td>Menu-adjustable with debounce on the OLED</td><td>Dovetail ASA rail lets the ASA slide for fine positioning.</td></tr>
         </tbody>
       </table>
     </div>
@@ -202,7 +202,7 @@
     <ol>
       <li><strong>Chrono first.</strong> Set velocity to your field limit (≤300 fps, always). Allow four shots to re-stabilise after changes.</li>
       <li><strong>Supply pressure.</strong> First stage per the table above for your generation; confirm with a gauge.</li>
-      <li><strong>LPR.</strong> Set per manual (shims on LED-era; 65 psi spec on G7-era) before touching the board.</li>
+      <li><strong>LPR.</strong> Set to the recommended output PSI for your marker before touching the board.</li>
       <li><strong>Dwell.</strong> Start at factory default (11 ms on A1). Shorten for gas savings and noise; lengthen only if you're choppy or running cold/dirty paint.</li>
       <li><strong>MROF.</strong> Set to what your loader can actually feed — not beyond it.</li>
       <li><strong>Eyes/sensor.</strong> Eyes on, correct loader class, sensitivity per conditions (C.O.P.S. levels or eye calibration).</li>
