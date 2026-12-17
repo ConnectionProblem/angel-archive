@@ -11,8 +11,7 @@ Plain static HTML/CSS/JS — no build step, no dependencies. Works on GitHub Pag
 |---|---|
 | `index.html` | Home / landing page |
 | `history.html` | Company + product timeline (WDP → APS) |
-| `models.html` | Full model index with era grouping + comparison table |
-| `custom.html` | Private-label & custom variants per base model (Eclipse, Adrenaline, Ripper, Warped Sportz…) |
+| `models.html` | Full model index with era grouping + comparison table + private-label & custom variants inline per generation (Eclipse, Adrenaline, Ripper, Cobra, Gat…) |
 | `boards.html` | Board & electronics library: aftermarket boards/chips filed by generation |
 | `models/*.html` | One page per model family (V6, LED, LCD, IR3, Speed, A4, G7, A1, AR:K/SB) |
 | `manuals.html` | Manual library (archive copies hosted in `manuals/`) + community archives |

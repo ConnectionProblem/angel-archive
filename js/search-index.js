@@ -3,12 +3,6 @@
    To add a page: append an entry here. */
 window.SEARCH_INDEX = [
   {
-    t: "Private-Label & Custom Variants",
-    u: "custom.html",
-    tags: "custom private label eclipse adrenalines ripper dark angel warped sportz cobra gat master tech force joy division arsenal devious mamba full force texas nitro rasta bonebrake c&c class apollo lasoya millennium impact dye fly ii 2k1 2k2 2k3 2000ad speed demon gambler sprite gothic wonderboy rage arkangel fang trigger fill nipple banzai splash anodizing pk selective james graley four axis mill Jim Eaton aa2 serial speed 2006 rebadge team gun pump scout pbnation",
-    b: "Every private-label and custom version of each Angel model, organised in archive generation order (V6/LED, LCD, IR3, A4, G7, A1) from Pump Scout's PBNation reference census t=3081147 posts 2-7 (as archived 2025-08-21) plus corroborating records. Gen 1 LED family: V6, LED, 1997 LED, Adrenaline LED, Alien Abduction LED, Dark LED, Eclipse LED, Truth LED. Gen 2 LCD family: LCD, 2k1, 2k2, 2k3 LE, 2000AD, Adrenaline + Featherlight, Apollo, C&C 2k1/2k2, Cobra, Cobra Mamba, Dark 2000/2001/2002, Dark Rocky, Dye, Fly II, Impact, Joy, Lasoya Earth/Fire Element, Millenium, Ripper (Jim Eaton milling). Gen 3 IR3 family: IR3, Bonebrake, C&C, CLASS, Cobra Mamba, Dark, Dark Rocky Cagnoni, Fly, Impact, Speed 03, Speed Demon. Gen 4 A4 family: A4, Master Tech Force 4, A4 Fly, A4 Fly Cobra, A4 Fly Joy, A4 Fly Rasta, Master Tech Force Fly + Sprite, Mamba A4 Fly, Full Force team gun, Texas Nitro team gun, 05 Speed, 05 Speed Bonebrake, 05 Speed Gambler, Euro Speed (filed under Gen 4). Gen 5 G7 family: G7, G7 Arsenal, G7 Joy, Cobra G7, G7 Fly, Dark G7 Fly, G7 Fly Arsenal, G7 Fly Devious, 06 Speed, Angel Gat private-label Speed 2006. Gen 6 A1 family: A1, A1 Joy, A1 Rage, A1 Fly, A1 Fly Cobra, Gothic, Joy, Sly, Rasta, Wonderboy, AR:K Arkangel Scenario (fixmyangel.com), A1 Fly SE, A1 Fly SB. Cross-cutting Cobra company section. Sources & status in page footer."
-  },
-  {
     t: "Home — Angel Archive",
     u: "index.html",
     tags: "home intro overview wdp aps angel paintball archive",
@@ -23,8 +17,8 @@ window.SEARCH_INDEX = [
   {
     t: "Models — every generation",
     u: "models.html",
-    tags: "models list comparison v6 led lcd ir3 speed euro a4 g7 angel one ar:k sb fly se 2k2 years identification generations hierarchy",
-    b: "Full model index organised into six generations in archive order: Gen 1 V6 + LED; Gen 2 LCD; Gen 3 IR3 + Speed 03/04; Gen 4 Angel 4 + Speed 05 + Euro Speed (archive correction; thread lists Euro with IR3) + 4 Fly; Gen 5 G7 + G7 Fly + Speed 06; Gen 6 Angel One + One Fly + Fly SE + AR:K/SB. Each generation section lists its production models plus the private-label and custom lines filed under it (links to custom page, incl. Pump Scout thread families). Generation comparison table: display, anti-chop, battery, input pressure, dwell range per model."
+    tags: "models list comparison v6 led lcd ir3 speed euro a4 g7 angel one ar:k sb fly se 2k2 years identification generations hierarchy private label custom eclipse adrenaline ripper cobra gat joy division master tech variants",
+    b: "Full model index organised into six generations in archive order: Gen 1 V6 + LED; Gen 2 LCD; Gen 3 IR3 + Speed 03/04; Gen 4 Angel 4 + Speed 05 + Euro Speed (archive correction; thread lists Euro with IR3) + 4 Fly; Gen 5 G7 + G7 Fly + Speed 06; Gen 6 Angel One + One Fly + Fly SE + AR:K/SB. Each generation section lists its production models plus the private-label and custom lines filed inline under it (variant tables incl. Pump Scout thread families, plus documented examples in prose: Eclipse, Adrenaline, Ripper, Master Tech, Joy Division, Cobra, Gat). Generation comparison table: display, anti-chop, battery, input pressure, dwell range per model."
   },
   {
     t: "Boards & Electronics",
