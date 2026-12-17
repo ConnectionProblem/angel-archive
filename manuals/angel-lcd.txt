@@ -1,0 +1,342 @@
+Angel LCD Manual © by www.angel-owners.de
+ANGEL LCD MANUAL
+PROVIDED BY GERMAN ANGEL OWNERS www.angel-owners.de
+1
+
+Angel LCD Manual © by www.angel-owners.de
+IMPORTANT SAFETY GUIDELINES
+Warnings for safe ANGEL LCD TM handling
+· The ANGEL LCD TM is not a toy. · Careless or improper use, including failure to follow instructions in the operators manual, could
+cause death or serious injury. · Paintball industry standard head / face / throat / eye protection designed specifically for paintball
+games must be worn by user and any person within 200 yards (183 meters). · Do not shoot at a person at close range. · Observe all local laws, regulations, and guidelines. · Use only on professional paintball fields where codes of safety are strictly enforced. · Must be at least 18 years of age to purchase and use under adult supervision · Use compressed air / nitrogen only. DO NOT USE CO2. · Use 0.68 caliber paintballs only. · Read Operators Manual before use and comply with all safety instructions. · Insert barrel bung when not in use. · Always switch gas source OFF when not in use.
+· THE ANGEL LCD TM CAN HOLD A SMALL CHARGE OF GAS, TYPICALLY 2 SHOTS. WITH THE GAS SOURCE REMOVED, FIRE THE ANGEL LCD TM TO REMOVE THIS SURPLUS GAS.
+· Ensure the Tab key is inserted, or "SAFE" mode is selected when not in use. · Never shoot at velocities in excess of 300FPS / 91.44 Meters per second. · Do not fire the ANGEL LCD TM with the breech open or without the bolt in the breech, as high
+pressure gas will be emitted. Never put high pressure gas directly against skin. · Do not fire the ANGEL LCD TM with the breech block pull knob in the unlocked position. · Never put your fingers or any foreign objects into the paintball feeding tube · SHOULD YOU BE UNSURE AT ANY STAGE YOU MUST SEEK EXPERT ADVIC
+2
+
+Angel LCD Manual © by www.angel-owners.de
+OPERATING INSTRUCTIONS
+THE CHARGER WILL BECOME WARM DURING USE. DO NOT COVER THE CHARGER. ENSURE IT IS IN A VENTILATED LOCATION.
+· USE ONLY A 12v NEGATIVE EARTH POWER SUPPLY. (For example a car lighter socket).
+· VOLTAGES IN EXCESS OF 13.8 VOLTS WILL DAMAGE THE LCD ELECTRONICS.
+Charging
+Before initial use of the ANGEL LCD TM it is necessary to give the power pack a full charging cycle of 7 hours. This will ensure the long life of the power pack. Subsequent charges will be in the region of 3-4 hours for full charge. The electronics will control the charging cycle and ensure that your battery does not take a nicad memory or exceed charging currents or temperatures. The ANGEL LCD TM may be left charging for prolonged periods without damage occurring to the battery pack.
+Full fast charge is a 3-4 hour charge cycle giving sufficient power for approximately 350,000 consecutive shots with the hopper also being powered.
+A 1-hour charge will give sufficient power for approximately 16,000 consecutive shots with the hopper also being powered. The ANGEL LCD TM will continue to use power even when in power saving sleep mode. A battery will discharge in approximately 288 hours even if the marker is not being used. To save your charge the insertion of the Tab Key will isolate the battery. When the ANGEL LCD TM is in storage or transit ensure the Tab Key is inserted.
+Stage 1
+Insert cigar lighter adapter into a 13.8V negative earth socket as found in most motor vehicles (red light on the adapter will illuminate to indicate that power is present).
+Stage 2 Ensure the yellow Tab Key is removed from the rear panel of the ANGEL LCD TM . No charging can occur until this Tab key is removed.
+Stage 3 Insert remote plug from charger into the socket on the rear of the ANGEL LCD TM the socket is located on the rear of the grip frame under a rubber protection grommet.
+CAUTION: Care must be shown with the charger to ensure the remote plug is not pulled or twisted by the lead. Shorting this lead can result in damage to the electronics in your ANGEL LCD TM.
+Stage 4 · The LCD on the ANGEL LCD TM will indicate the status of the charging cycle.
+· The 4 bar segment will cascade to indicate charge is being taken.
+3
+
+Angel LCD Manual © by www.angel-owners.de
+· When a full charge has been taken all 4 segments will be illuminated permanently. · The charge cycle cannot operate under the following conditions and a warning will be given on the
+LCD display. If the display shows "TAB IN" this is advising you of one or more of the following: Tab Key is still inserted in the back panel or the battery is not plugged into the circuit board · Removal of the charger before a full charge cycle has been completed will result in a short charge. The indicator will show all segments illuminated when the charger is removed but they will indicate the 3/4 1/2 1/4 status more quickly due to the battery not being fully charged. · If the charge cycle is interrupted before full charging has occurred the electronics will go into analysis mode and display all the segments cascading for up to 1 minute. Stage 5 Unplug the charger from the ANGEL LCD TM and replace the rubber cover grommet to prevent the entry of dirt.
+Propellant air/Nitrogen supply
+ENSURE THE ANGEL LCD TM IS SWITCHED OFF BY INSERTING THE TAB KEY OR SWITCHING TO "SAFE" MODE PRIOR TO COMMENCING.
+· Ensure the Angel LCD TM is in safe mode or the tab key is inserted.
+· Ensure a barrel bung is fitted.
+· Ensure eye protection is worn.
+· Adhere strictly to all warnings given.
+· Ensure only air / nitrogen is used. · Only use a regulator which has been designed for use with a paintball marker. E.g.. the electronic
+Angel Air TM SHOULD YOU BE UNSURE AT ANY STAGE YOU MUST SEEK EXPERT ADVICE
+The ANGEL LCD TM is designed to operate on air or nitrogen only. This needs to be supplied to the ANGEL LCD TM at a regulated pressure of 800-850psi (55-59 BAR) from your first stage regulator. This can be achieved by the use of a suitable regulator such as the ANGEL AIR TM. Connect the regulator gas outlet to the ANGEL LCD TM front grip using the connector supplied. Or a suitable 1/8 NPT connector can be used to make the connection. If using the Mamba Macro or Micro Line TM as supplied, the fittings may be removed by pulling back the collet to release the hose then shortening the hose to the length required before re-fitting.
+Switching the ANGEL LCD TM on
+· To switch your ANGEL LCD TM ON ensure the battery is charged and the Tab Key is removed. · Press and hold the RED button located on the rear of the grip frame for 1 second, the display will
+now read "SAFE".
+4
+
+Angel LCD Manual © by www.angel-owners.de
+· Turn on your gas source. · Press and hold the RED button for 1 second and the display will now show "LIVE" Adhere strictly to all safety warnings and guidelines The ANGEL LCD TM is now in an armed state.
+Fitting the hopper INTELIFEED TM (OPTIONAL ACCESSORY)
+The ANGEL LCD has the ability to power motorized hoppers, the agitation cycle and electrical supply coming from the ANGEL LCD TM direct. This Intellifeed system monitors your fire rate and switches on the agitator as necessary. (See diagrams General assembly & wiring diagram)
+· Remove the existing sight rail using suitable metric Allen key · Remove the breech block, pull knob by opening the breech, then unscrewing the pull knob while it
+is retracted.
+· Remove the 2-countersunk Allen screws with suitable metric Allen key from the back plate,
+Caution: A spring is located under the back plate. · Remove the left-hand side grip cheek and unplug the battery & 14-way solenoid. · Remove the grip frame screws and remove the frame. Caution: Care must be shown as the
+trigger return spring is located under the frame. · Insert the replacement sight rail and wiring loom. Feeding the wires and white plug though the
+body to exit at the underside by the other plugs. · Refit the frame. Caution: Care must be shown to ensure the spring is located correctly. · Insert all plugs in their relevant sockets. Caution: Care must be shown to ensure wires do not
+snag on the "vibes" vibrator motor. · Refit grip cheek cover, rear back plate, breech block pull knob, & the sight rail. · The flying lead has a mating plug that fits to the socket on the sight rail. This should be soldered
+directly to the hopper motor. All other electronics within the hopper must be removed prior to fitting this lead. Each lead may be soldered to either of the motor connections.
+NOTES
+· When in semi mode, single shots at a rate of less than one shot per second causes the hopper not to agitate. Shots greater than two shots per second, the agitator will agitate for two seconds. This cycle will repeat as the trigger is pulled.
+· When in enhanced modes the hopper will agitate on first shot.
+Bolt Removal Rotor-breech TM
+Do not fire the ANGEL LCD TM with the breech open or without the bolt in the breech.
+5
+
+Angel LCD Manual © by www.angel-owners.de
+· Ensure the ANGEL LCD TM is in "SAFE" mode or the Tab key is inserted. · Pull the `Pull knob' and rotate 90 degrees so that the knob remains in the unlocked position. · Swing out the Rotor Breech block so that the bolt is exposed. The breech will not open if the bolt
+is in the forward position. Ensure it is retracted by either: momentarily gassing the ANGEL LCD TM or pushing the bolt back with a squeegee · Retract the bolt by pulling rearwards. · Replace the bolt. Follow stages in reverse order.
+Velocity Adjustment
+Velocity adjustments need to be carried out using a suitable chronograph. The current maximum velocity allowed in most tournament play is 300 FPS. Max velocity is governed by local applicable law. Check with law enforcement office, or local professional paintball venue for limits in your area. Decrease velocity
+· The velocity adjusting screw is located on the lower portion of the front grip. Use a suitable metric 3mm A/F Allen key to adjust.
+To decrease the velocity, insert 3 mm A/F Allen key and rotate CLOCKWISE. Caution: When reducing velocity, allow four shots for the complete system to be at the new regulated pressure. Increase velocity
+To increase the velocity insert 3.0 mm A/F Allen key and rotate COUNTERCLOCKWISE.
+EXTERNAL ELECTRONIC LCD MENUS
+The ANGEL LCD TM has a number of features that can be adjusted to suit your individual needs. These features are designed to enhance your play and also to supply you with a wealth of information. These are accessible via the external menu list. You can also read the setting that has been set via the internal menu list. (See external menu diagrams)
+· The menus can only be accessed when the marker is in "SAFE" mode and the Tab Key is removed.
+· Follow the external menu list diagrams for relevant settings. · Should you wish to return to factory settings the ANGEL LCD TM has a unique feature that allows
+you to return to the factory defaults. See internal menu diagram for instructions . The ANGEL LCD TM also has the unique feature that ensures any settings that you enter are stored in a non-volatile memory that will not be lost by the removal of the battery or a flat battery status.
+6
+
+Angel LCD Manual © by www.angel-owners.de
+Back-light feature
+This enables you to switch ON or OFF the back- lighting on your display. (See external menu diagrams for setting).
+Temperature feature
+This allows you to set the temperature display between Fahrenheit and Centigrade. This feature is useful in determining the ambient temperature to allow you to select your accessories for the climatic conditions in the format you prefer. NOTE: This can not be changed by the external menu (See Internal menu diagrams for setting).
+Cycles (total shot) feature
+This is a chronological record of the total number of shots fired by your ANGEL LCD TM . The user cannot reset this. (See external menu diagrams for setting).
+Trip (shot counter) feature
+This allows you to record the number of shots fired at any stage e.g. Per game, per event or per day. It may be reset at any time you require. (See external menu diagrams for setting).
+Faults feature
+This is a self-diagnostic fault finding program that will check the condition of the electronic circuits.
+TAB IN = Battery disconnected or Tab Key inserted when trying to charge CODE 1 = Faulty battery (NOTE CODE) can occur during the first 3 charges when new or replacement battery is fitted CODE 2 = Hopper using too much power (sticky motor) CODE 3 = Over temperature (ambient temperature too high) CODE 4 = Under temperature (ambient temperature too low) (See external menu diagrams).
+ID Number feature
+Unique ID numbers that must be quoted for all repair work. (See external menu diagrams).
+ROF feature (rate of fire)
+This records the highest rate of fire achieved over a 1-second period. The data will be constantly updated should the new reading exceed the previous reading. The ROF feature can be zeroed at any time. (See external menu diagrams for setting).
+MROF feature (maximum rate of fire limit)
+This allows you to tune your maximum rate of fire to your style of play and feed system. Certain modes are capped and non-adjustable. The rate of fire should not be set greater than what your feed system is
+7
+
+Angel LCD Manual © by www.angel-owners.de
+capable of delivering. This can not be changed by the external menu (See Internal menu diagrams for setting ). See table on Modes for maximum allowable settings. NOTE: This can not be changed externally.
+Timer feature (game timer)
+The "vibes" timer is a unique interactive game timer that takes the stress out of game play. It will also allow you to play set moves in unison with your team mates. The timer can be set in 1 minute increments from 5 to 20 minutes then in 5 minute increments from 25 - 60 minutes. The timer is started via your first shot, which allows you to concentrate on your game play. The alarms will activate every 5 minutes, the last minute and the last 10 seconds of the set time. (See setting and using game timer diagrams ).
+Dwell feature
+Dwell is what controls the valve opening time. Longer dwell uses more gas and generates more noise but allows the marker a greater tolerance to paint, temperature and pressure variables. Shorter dwell uses less gas and reduces noise but will not tolerate poor quality paint.
+Caution: Adjustment is only recommended if you wish to fine-tune your marker to specific accessories. (See Internal menu diagrams for setting ). NOTE: This can not be changed externally.
+Vibes game alarm feature
+This feature allows you to switch the vibrator alarm On or Off. The vibes alarm is independent of the game timer functions.
+Mode feature
+26 modes of shooting may be selected. The firing modes listed are programmed in the ANGEL LCD TM . including 5 modes that you may program yourself using the ANGEL DATA LINK. NOTE: This can not be changed externally.
+In certain countries local applicable laws may mean certain modes may not be enabled or allowed. Check with law enforcement office, or local professional paintball venue.
+Battery Status feature
+The battery status is indicated at all times by the 4-segment display. Power is drawn whilst the ANGEL LCD TM has power connected. A battery will last approximately 280 hours until it is discharged. To prevent this discharge ensure the Tab Key is inserted at the end of the day or event. The last segment indicates that you have approximately 16000 shots left with a hopper being powered.
+Pin number feature
+If you have entered a Pin number this feature allows you to enter the pin number to lock or unlock your ANGEL LCD TM. The Pin Feature will help to prevent unauthorized use.
+Caution: Once the pin number is set should you forget your pin code, and cannot unlock the ANGEL LCD
+8
+
+Angel LCD Manual © by www.angel-owners.de
+TM you must contact WDP Ltd and have to hand your unique serial number. This can be displayed by pulling the trigger when the ANGEL LCD TM is locked or in safe mode. You must also provide verifiable proof of purchase and identity before we will issue you a unique unlocking code to your ANGEL LCD TM. When entered this code allows you to enter a fresh pin number. You may incur a small administration charge for this service.
+INTERNAL TOURNAMENT LCD
+· The ANGEL LCD TM has a number of features that can be adjusted to suit your individual needs. These features that can change the performance of the gun are only accessible via the internal menu list. This is to ensure that they pass tournament and field operator requirements.
+· The menus can only be accessed when the marker is in "safe" mode and the Tab Key is removed. Remove left hand grip cover screws to expose the circuit board.
+· Follow the internal menu list diagrams for relevant settings. Should you wish to return to factory settings the ANGEL LCD TM has the unique feature that allows you to return to the factory defaults. (See internal menu diagram for instructions.)
+· The ANGEL LCD TM also has the unique feature that ensures any settings that you enter are stored in a non-volatile memory that will not be lost by the removal of the battery or a flat battery status.
+Mode feature
+26 modes of shooting may be selected. The firing modes listed below are programmed in the ANGEL LCD TM . Including 5 modes that you may program yourself using the ANGEL DATA LINK. (See Internal Tournament diagrams for setting).
+In certain countries local applicable laws may mean certain modes may not be enabled or allowed. Check with law enforcement office, or local professional paintball venue.
+A = Auto to a Max of 13/sec B = TRUE SEMI Max of 20/sec C = 2 shot burst variable rate to a Max of 13/sec D = 3 shot burst variable rate to a Max of 13/sec E = 4 shot burst variable rate to a Max of 13/sec F = 5 shot burst variable rate to a Max of 13/sec G = 6 shot burst variable rate to a Max of 13/sec H = 7 shot burst variable rate to a Max of 13/sec I = 8 shot burst variable rate to a Max of 13/secJ J = 2 shot ZIP fixed rate of 8.75/sec K = 3 shot ZIP fixed rate of 8.75/sec L = 4 shot ZIP fixed rate of 8.75/sec M = 5 shot ZIP fixed rate of 8.75/sec N = 6 shot ZIP fixed rate of 8.75/sec O = 7 shot ZIP fixed rate of 8.75/sec P = 8 shot ZIP fixed rate of 8.75/sec Q =10 ms reduction between shots ramp Max rate of 13/sec R = 20 ms reduction between shots ramp Max rate of 13/sec S = 40 ms reduction between shots ramp Max rate of 13/sec T = Programmable mode via data link Max rate of 13/sec U = Programmable mode via data link Max rate of 13/sec V = Programmable mode via data link Max rate of 13/sec W = Programmable mode via data link Max rate of 13/sec
+9
+
+X = Programmable mode via data link Max rate of 13/sec Y = Multiplier (locked out sleeper) Z= TT (locked out sleeper)
+
+Angel LCD Manual © by www.angel-owners.de
+
+Dwell feature
+Dwell is what controls the valve opening time. Longer dwell uses more gas and generates more noise but allows the marker a greater tolerance to paint, temperature and pressure variables. Shorter dwell uses less gas and reduces noise but will not tolerate poor paint on pressure variables. Adjustment is only recommended if you wish to fine-tune your marker to specific accessories. Optimum setting is 14 milliseconds. Adjustment range 10 milliseconds to 24 milliseconds.
+Caution: Dwell settings to low may cause low velocity, always verify that your velocity has not been affected.
+(See Internal menu diagrams for setting)
+MROF maximum rate of fire limit
+This allows you to tune your maximum rate of fire to your style of play and feed system. Certain modes are capped or non-adjustable. The rate of fire should not be set greater than what your feed system is capable of delivering. See table on Modes for maximum allowable settings. (See Internal menu diagrams for setting ).
+Temperature feature
+This allows you to set the temperature display between Fahrenheit and centigrade. This feature is useful in determining the ambient temperature to allow you to select your accessories for the climatic conditions in the format you prefer. (See Internal menu diagrams for setting).
+Pin number setting feature
+This allows you to set your own personal pin number for added security. When the pin number is enabled the ANGEL LCD TM is locked and incapable of firing to prevent unauthorized use. We recommend you use this security feature to protect your investment and others from misuse.
+Caution: Once the pin number is set should you forget your pin code, and cannot unlock the ANGEL LCD TM . You must contact WDP Ltd, and have to hand your unique serial number, which can be displayed by pulling the trigger when the ANGEL LCD TM is locked or in safe mode. You must also provide verifiable proof of purchase and identity before we will issue you a unique unlocking code to your ANGEL LCD TM. When entered this code allows you to enter a fresh pin number. You may incur a small administration charge for this service.
+(See Pin number menu diagram for setting.)
+NOTE: All the features that are available on the external menu can also be accessed from the internal menu for your convenience. (See external menu list for these other settings)
+
+10
+
+Angel LCD Manual © by www.angel-owners.de
+MAINTENANCE
+General care and cleaning
+The ANGEL LCD TM should be cleaned externally using a synthetic oil moistened cloth only.
+Caution: Under no circumstances should you use hydrocarbon-based oils, as these will cause irrevocable damage to the internal seals, e.g.: WD40, Vaseline, Duck oil, Engine oil, Plus gas or 3 in 1. Suitable oils are Gold cup & Automag lubricant.
+No solvents, chemical or abrasive cleaning products should be used.
+All external and internal moving parts should be lubricated using light synthetic oil only. The frequency should be at least every event or 8000 shots, this can be achieved by adding 2 drops of oil into the exhaust port located under the rotor breech.
+The ANGEL LCD TM should never be immersed into water otherwise damage may occur to the electronics. The electronics are moisture / damp proof only to IP65. Ensure correct tools are used only. All threads are metric except gun accessory mountings onto the grip frame, which is industry standard 10/32 UNF at centers 0.75 inches. The screw thread length must not exceed 0.375 inches 10mm into the bottom of the frame otherwise damage will occur to the electronics. We recommend that you remove the left-hand cheek cover and ensure the screws do not project into the circuit board cavity when attaching accessories.
+Low Pressure Regulator (LPR) Adjustment
+The low-pressure regulator controls the pneumatic cycle of the ANGEL LCD TM and is located in the lefthand chamber in the front of the ANGEL LCD TM body. The pressure needs to be at 85 PSI (6.0 BAR) and adjustment is achieved by the addition of or removal of shims. Each shim equals approximately 3.5 PSI / 0.2BAR. We recommend the use of the optional service tools and lubricate parts with synthetic lubricant only (See general assembly diagram).
+Exhaust Valve Removal
+· Ensure the ANGEL LCD TM is degassed and in "SAFE" mode or the tab key inserted. · Remove the left end cap using suitable metric 4.0 mm A/F Allen key. Unscrew the mini reg. · Remove the flash tank by inserting a 4mm A/F Allen key into the cap head screw located in the
+flash tank. Caution there is one 'O' ring located on the top of the flash tank. · Remove the flash tank manifold by inserting a 3mm A/F Allen key into the button head screw
+located on the manifold. Caution there are two 'O' rings located on this manifold. · Pull out the LPR retaining pin. · Remove the LPR piston. Use the LPR piston extraction tool (optional accessory). Ensure the
+springs and shims are also removed
+11
+
+Angel LCD Manual © by www.angel-owners.de
+· Using a suitable blunt hooked pick slowly retract LPR by inserting the pick into the LPR piston hole.Caution: care must be taken so that the bore is not scored or the seals are damaged.
+· Remove the valve spring and exhaust valve stem.
+IMPORTANT NOTES: for re-assembly of components.
+· Ensure exhaust valve is located in exhaust body within the ANGEL LCDTM. · Ensure the spring is located onto the LPR body. · Ensure the hole in the LPR body is in the correct orientation to the LPR lock pin hole in the main
+body prior to refitting. · Slowly insert the LPR pushing it down with your thumb, when the holes line up insert the lock pin
+into the hole. · Ensure the shims have been replaced. · Ensure the springs are in the right order on the LPR piston. · Ensure the 'O' rings are present on the manifold prior to its replacement. · Ensure the 'O' ring is present on the flash tank prior to its replacement.
+Ram Stroke Adjustment
+· Ensure the Tab key is in or in SAFE mode · Ensure the gas supply is ON. · Ensure bolt is fully retracted. Remove the breech block pull knob by gently pulling and rotating 90
+degrees. · Remove the countersunk screws holding the back plate, using suitable metric Allen key. · Carefully lift the back plate off. Caution: there are wires attached to the back plate and a spring is
+located under the back plate. Care must be taken so that the wires are not pulled or trapped during maintenance. · Retract breech block lock pin and spring. · Using circlip pliers or the ram location tool (optional accessory) rotate ram assembly clockwise until slight resistance is felt in opening the breech block. If rotated too far the breech will not open so rotate counterclockwise and repeat operation. Caution: The ram must always be rotated clockwise when setting.
+· Replace the breech block lock pin, spring, back plate & breech block pull knob. Caution: ensure that no wires become trapped.
+Ram Snap Ring Adjustment/Replacement
+· Follow ram stroke adjustment procedure. · Ensure the ANGEL LCD TM is degassed and in "SAFE" mode.
+12
+
+Angel LCD Manual © by www.angel-owners.de
+
+· Remove snap ring nut using suitable metric Allen key. Ensure that the ram does not rotate by holding it in place with circlip pliers or the ram alignment tool (optional accessory)
+· Remove the snap ring `O' ring with a suitable pick if worn or damaged and replace with a new replacement.
+· Apply a small amount of low strength loctite to the snap ring screw. Replace the ram snap ring nut ensuring the Ram assembly does not rotate by using circlip pliers or the ram alignment tool (optional accessory) until slight resistance felt.
+· Gas up the ANGEL LCD TM and switch the ANGEL LCD TM ON. See diagrams 18 - 19 and 24
+Adhere strictly to all safety instructions & guidelines.
+· Fire the ANGEL LCD TM whilst rotating the snap ring screw clockwise until the ANGEL LCD TM ceases to fire, now rotate the snap ring screw counterclockwise ¼ of a turn. Ensure the ANGEL LCD TM fires.
+· Replace the remaining parts as per ram stroke adjustment.Caution: ensure no wires become trapped.
+
+Trigger Adjustment
+The trigger can be adjusted for 2 parameters. The trigger return stroke and the trigger over travel. These adjustments allow you to have a total trigger movement as little as 1/4 of a mm. Setting the differential between these 2 parameters too small can cause erratic trigger operation. (See trigger adjustment diagram & wiring connections diagram).
+
+vibration.
+
+Never adjust your trigger so fine that accidental discharge can occur due to shock loads or
+
+· Remove the left-hand side grip cheek cover by removing the 3 screws using a suitable metric Allen key.
+
+· Unplug the battery and solenoid plugs.
+
+· Remove the 2 grip frame screws holding the frame to the body using a suitable metric Allen key.
+
+· Remove the frame from the body. Remove the trigger return spring from the top of the trigger. You now have access to the trigger adjustment screws.
+
+· Any adjustment to these screws we recommend removing and applying a small amount of Loctite low strength thread lock.
+
+· The screw nearest to finger location that projects above the trigger controls the over travel. Using a suitable metric Allen key adjust to suit. Counterclockwise reduces the over travel.Caution: There must be sufficient over travel to activate the microswitch.
+
+· The screw that is recessed into the trigger below the return spring controls the return stroke. Using a suitable metric Allen key adjust to suit. Clockwise reduces the return stroke.Caution: There must be sufficient return stroke to reset the microswitch.
+
+13
+
+Angel LCD Manual © by www.angel-owners.de
+· By replacing the trigger spring and offering the frame to the body you can verify your settings by pulling the trigger, you will hear an audible "click" from the microswitch verifying its operation.
+· Replace grip frame screws and wiring connectors into the PCB. Caution: Do not trap any wiring, or the trigger return spring between the body & frame.
+· Replace grip cheek cover screws using a suitable metric Allen key adjust to suit.
+Testing Pneumatics
+Adhere strictly to all safety instructions & guidelines.
+To test the pneumatics follow the procedure listed. (See wiring connections diagram). · Ensure the ANGEL LCD TM is `LIVE' and gassed up. · Remove the 2 fixing screws that hold the sight rail on using suitable metric Allen key. · Gently lift off the sight rail. · Using a pencil, press and hold the orange button on top of the 14-way valve. The pneumatics will now operate as all electronics are bypassed, The ANGEL LCD TM should fire a shot with the bolt remaining in the forward position. · On removing the pencil the pneumatics will reset with the bolt returning to its rest position. This shows that pneumatics have functioned correctly. · Should the pneumatics not operate this indicates that there is a pneumatics problem.
+Testing Electronics
+Should the ANGEL LCD TM have not fired when the trigger is pulled prior to this test, this indicates an electronic problem.
+Check that the battery has been charged for four hours.
+FAULT FINDING
+Angel will not fire
+IS AIR/NITROGEN PRESENT - See gassing up the ANGEL LCD TM IS BATTERY PACK CHARGED? - See charging the ANGEL LCD TM IS THE ANGEL IN `SAFE'? - See switching the ANGEL LCD TM On and ON/OFF FUNCTIONS IS TAB KEY IN? - See switching the ANGEL LCD TM On and ON/OFF FUNCTIONS IS THE TRIGGER ADJUSTED CORRECTLY? - See TRIGGER ADJUSTMENT and TRIGGER ASSEMBLY IS BOLT JAMMED FORWARD? - Clear blockage from breech. IS RAM SNAP RING TOO TIGHT? - See RAM SNAP RING ADJUSTMENT and RAM ASSEMBLY ARE PNEUMATICS WORKING? - See TESTING PNEUMATICS.
+14
+
+Angel LCD Manual © by www.angel-owners.de
+Velocity too low or high
+IS INLET PRESSURE FROM HIGH PRESSURE REGULATOR SET CORRECTLY? - See GAS SOURCE IS VELOCITY ADJUSTER SCREW SET CORRECTLY? - See VELOCITY ADJUSTMENT IS BOLT STICKING? - Check ANTI-DOUBLE BALL IS LPR SET CORRECTLY? - See LPR ADJUSTMENT and LPR ASSEMBLY IS VALVE DWELL SET CORRECTLY? - See DWELL FEATURE IS RAM SET CORRECTLY? - See RAM STROKE ADJUSTMENT IS SNAP RING SET CORRECTLY? - See RAM SNAP RING ADJUSTMENT and RAM ASSEMBLY
+Chopping paintballs
+IS SUITABLE WORKING HOPPER FITTED? - See WIRING CONNECTIONS. IS RATE OF FIRE SET TOO HIGH? - See MROF ADJUSTMENTS IS THE ANTIDOUBLE BALL PRESENT? - Clean or replace. See GENERAL ASSEMBLY
+Firing too slow
+IS RATE OF FIRE SET CORRECTLY? - See MROF ADJUSTMENT.
+Excessive noise or gas consumption
+IS VALVE DWELL SET CORRECTLY? - See VALVE DWELL ADJUSTMENT IS LPR PRESSURE SET CORRECTLY? - See LPR ADJUSTMENT and EXHAUST VALVE STEM IS EXHAUST VALVE WORN? - See EXHAUST VALVE REMOVAL and EXHAUST VALVE STEM
+Gas leaking
+FROM BACK COVER? - See TESTING PNEUMATICS FROM GAS JOINTS? - Check all fittings. See GENERAL ASSEMBLY FROM EXHAUST VALVE? - See EXHAUST VALVE REMOVAL(fig). and EXHAUST VALVE REMOVAL FROM RAM? - See TESTING PNEUMATICS
+Electronic display problems
+RANDOM DIGITS? - Remove battery plug or insert tab key to reset. See SWITCHING THE LCD ON and ON/OFF FUNCTIONS GHOSTING OF DISPLAY? - Charge battery, check LCD board connections. See WIRING CONNECTIONS DATA LINK NOT WORKING? - Reset to factory defaults. See INTERNAL MENU LIST NO DISPLAY? - Charge battery.
+SPARE PARTS
+Grip frame/Trigger Parts
+LCD 010 - GRIP FRAME ASSEMBLY (TRIGGER /FRAME /GRIPS & WINDOWS) LCD 011 - GRIP CHEEK WITH WINDOWS LCD 012 - TRIGGER SPRING LCD 013 - TRIGGER ASSEMBLY
+15
+
+Angel LCD Manual © by www.angel-owners.de
+LCD 014 - GRIP FRAME SCREWS 2 OFF LCD 015 - GRIP CHEEK SCREWS 6 OFF
+Flash Tank/Mini Regulator Parts
+LCD 016 - FLASH TANK LCD 017 - FLASH TANK FIXING SCREW LCD 018 - FLASHTANK SEAL LCD 019 - FLASH TANK MANIFOLD LCD 020 - FLASH TANK MANIFOLD SEALS LCD 021 - FLASH TANK MANIFOLD FIXING SCREW LCD 022 - MINI REG ASSEMBLY
+Breech Block Lock Parts
+LCD 023 - BREECH BLOCK LOCK PIN LCD 024 - BREECH BLOCK LOCK PIN SPRING LCD 025 - BREECH BLOCK RELEASE KNOB
+Bolt Parts
+LCD 026 - BOLT ASSEMBLY
+Exhaust Valve/LPR Parts
+LCD 027 - EXHAUST BODY LOCK PIN LCD 028 - EXHAUST VALVE GUIDE LCD 029 - EXHAUST VALVE STEM LCD 030 - EXHAUST VALVE SPRING LCD 031 - EXHAUST BODY SEAL (FRONT) LCD 032 - EXHAUST BODY SEAL (REAR) LCD 033 - LPR ASSEMBLY (BODY / SPRINGS / SHIMS / PISTON) LCD 034 - LPR LOCK PIN
+Electrics/Electronics
+LCD 035 - LCD DISPLAY ONLY (NO PCB BOARD) LCD 036 - CIRCUIT BOARD ONLY (NO LCD) LCD 037 - CIRCUIT PCB BOARD & LCD ASSEMBLY LCD 039 - CHARGER LCD 040 - BATTERY PACK / BUMPER LCD 041 - 14 WAY ASSEMBLY (NO MANIFOLD) LCD 042 - 14 WAY MANIFOLD LCD 043 - TAB KEY
+Main Body Parts
+LCD 044 - ANTI DOUBLE BALL ASSEMBLY LCD 045 - BARREL LCD 046 - BACK PLATE LCD 047 - PAINT FEED TUBE LCD 048 - BODY & BREECH BLOCK
+16
+
+Angel LCD Manual © by www.angel-owners.de
+LCD 049 - SIGHT RAIL LCD 050 - END PLUGS LPR & BATTERY LCD 051 - 14 WAY CLAMP PLATE
+Ram Assembly Parts
+LCD 052 - RAM ASSEMBLY LCD 053 - RAM BODY SEALS LCD 054 - SNAP RING SEAL
+Accessories
+LCD 055 - SERVICE TOOL KIT LCD 056 - HOPPER ADAPTOR KIT LCD 057 - EXTERNAL STAINLESS STEEL SCREW KIT LCD 058 - `O' RING KIT LCD 059 - BREECH BLOCK PULL KNOBS COLOURED 5 OFF LCD 060 - DATA LINK CONTROL BOX
+USEFUL CONVERSIONS
+Listed are some useful conversions relating to pressure, velocity, mass & distance.
+Pressure
+1 atm = 1.01325 bar 1 atm = 14.6959 psi 1 bar = 14.5038 psi 1 psi = 0.0689476 bar
+Velocity
+1 Ft/s = 0.3048 Mt/s 1 Ft/s = 0.000189394 mph 1 Mt/s = 3.28084 Ft/s 1 Mt/s = 2.23694 Mph 1 Mt/s = 3.6 Km/hr 1 Ft/s = 6.681818 Mph
+Mass
+1 g = 0.05274 oz 1 Kg = 2.20462 Ib 1 oz = 0.0283495 Kg
+Distance
+1 mm = 0.0393701Inch 1 Inch = 25.4 mm
+17
+
+Angel LCD Manual © by www.angel-owners.de
+1 thou = 25.4 micron 1 micron = 0.0393701thou
+TERMS OF WARRANTY EEC / R.O.W. (REST OF WORLD) EXCLUDING USA AND CANADA
+Subject to the conditions set out below WDP warrants that the ANGEL TM will correspond to it's specification at the time of delivery and will be free from defects in materials and workmanship for a period of six months from the date of purchase.
+WDP gives this warranty subject to the following conditions:
+Proof of purchase is required in all warranty claims;
+Warranty is not transferable.
+The company shall be under no liability in respect of any defect arising from fair wear and tear.
+Seals, batteries, wiring circuit boards, LCD displays and exhaust valves are not covered by this warranty. Wilful damage, negligence, abnormal working conditions, weather, accident, tampering, failure to follow manufacturer's instructions (whether oral or in writing), misuse or alteration or repair of the ANGEL TM without the company's written approval will invalidate this warranty and the company shall be under no obligation whatsoever to the purchaser in respect of any of the above breaches of this warranty.
+The above warranty does not extend to parts, materials or equipment not manufactured by the company, in respect of which the purchaser shall only be entitled to the benefit of any such warranty or guarantee as given by the manufacturer to the company. This warranty does not cover the following:
+Repairs, alterations or replacements not authorised by the manufacturer
+The gradual reduction in performance linked to the age of the ANGEL TM or usage
+Anything caused directly or indirectly by vandalism or theft
+Any damage to parts which are recalled by the Manufacturer
+Any loss damage or failure, which a qualified engineer appointed by the Manufacturer, believes could have been avoided or was totally or partly caused by a lack of maintenance.
+Subject as expressly provided in this conditions and except where the goods are sold to a person dealing as a consumer (within the meaning of the Unfair Contract Terms Act 1977) all warranties, conditions or other terms implied by statute or common law are excluded to the fullest extent permitted by law. Where the goods are sold under a consumer transaction (as defined by the Unfair Terms in Consumer Contracts Regulations 1994 S13159) the statutory rights of the purchaser are not affected by these conditions. Carriage charges in relation to warranty claims shall be borne by the customer.
+Where any valid claim in respect of the ANGEL TM is based in the quality or condition of the ANGEL TM or it's failure to meet specification, and such valid claim is notified to the company in writing and is in accordance with the company's standard terms and conditions of sale the company shall be entitled to repair or replace the goods or the part in question free of charge or, at the company's sole discretion,
+18
+
+Angel LCD Manual © by www.angel-owners.de
+refund to the purchaser the price of the goods (or a proportionate part of the price) but the company shall have no further liability to the purchaser. Except in respect of death or personal injury caused by the company's negligence, the company shall not be liable to the purchaser by reason of any representation, or any implied warranty, condition or other term, or any duty at common law, or under the express terms of this guarantee, for any direct or indirect, special or consequential loss or damage, whether to persons or property, costs, expenses or other claims for compensation or damages whatsoever (whether caused by the negligence of the company, it's employees or agents or otherwise) which arise out of or in connection with the supply of the ANGEL TM it's use, or misuse, or resale by the purchaser, or any individual, and the entire liability of the company under or in connection with the purchase or use or misuse of the ANGEL TM shall not exceed the purchase price of the ANGEL TM . Purchaser agrees to adhere strictly to all warnings and safety procedures and the contents of the Operator's Manual. The laws of England shall govern this warranty and the purchaser agrees to submit to the non-exclusive jurisdiction of the English courts. The supply and purchase of the ANGEL TM is subject to the company's standard terms and conditions of sale, a copy of which is available on request. ANGEL TM patents applied for, design rights and all rights reserved. The ANGEL TM is marketed and distributed by WDP Ltd a company registered in England No. 2114341. No warranty is given to parts not manufactured by the Manufacturer and all liability for loss damage or injury is excluded. This warranty must be construed and read in conjunction with the products terms and conditions of sale. To make a warranty claim, buyer must first contact the nearest authorised ANGEL TM Service Centre for instructions. A list of authorised ANGEL TM Service Centres may be obtained through WDP website www.wdp-paintball.com, or by contacting WDP by mail at WDP, Metro Triangle, 221 Mount Street, Nechells, Birmingham, England, B7 5QT, or by fax at + (44) (0) 121 327 3967, or by calling + (44) (0) 121 328 2228.
+19
+
+Angel LCD Manual © by www.angel-owners.de 20
+
+Angel LCD Manual © by www.angel-owners.de 21
+
+Angel LCD Manual © by www.angel-owners.de 22
+
+Angel LCD Manual © by www.angel-owners.de 23
+
+Angel LCD Manual © by www.angel-owners.de 24
+
+Angel LCD Manual © by www.angel-owners.de 25
+
+Angel LCD Manual © by www.angel-owners.de 26
+
+Angel LCD Manual © by www.angel-owners.de 27
+
+Angel LCD Manual © by www.angel-owners.de 28
+
+Angel LCD Manual © by www.angel-owners.de 29
+
+Angel LCD Manual © by www.angel-owners.de 30
+
+Angel LCD Manual © by www.angel-owners.de 31
+
+Angel LCD Manual © by www.angel-owners.de 32
+
+Angel LCD Manual © by www.angel-owners.de 33
+
+

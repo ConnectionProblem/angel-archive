@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — Angel Archive</title>
+<meta name="description" content="Common WDP/APS Angel questions: CO2 vs HPA, 300 fps limit, won't-fire checklists, chopping, leaks, batteries, C.O.P.S. vs Sensi vs Angel Eyes, parts availability, and what happened to APS.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c0c0f'/%3E%3Ctext x='32' y='47' font-family='Arial Black,Arial' font-size='42' font-weight='900' fill='%23c8ff00' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">ANGEL<span>//</span>ARCHIVE <em class="brand-sub">WDP · APS · 1997–2011</em></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="history.html">History</a>
+      <a href="models.html">Models</a>
+      <a href="custom.html">Custom</a>
+      <a href="boards.html">Boards</a>
+      <a href="manuals.html">Manuals</a>
+      <a href="settings.html">Settings</a>
+      <a href="faq.html" aria-current="page">FAQ</a>
+      <a href="maintenance.html">Maintenance</a>
+    </nav>
+    <div class="searchbox">
+      <input id="site-search" type="search" placeholder="Search…" autocomplete="off" aria-label="Search the archive">
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a><span class="sep">/</span>FAQ</p>
+
+    <div class="page-head">
+      <p class="kicker">Frequently asked · answered from the manuals</p>
+      <h1>FAQ</h1>
+      <p class="lede">The questions Angel owners actually ask, answered from the surviving WDP/APS documentation wherever possible — fault-finding checklists and all.</p>
+    </div>
+
+    <h2>Basics</h2>
+
+    <details class="faq-item">
+      <summary>Can an Angel run on CO₂?</summary>
+      <div class="faq-body">
+        <p><strong>No — air or nitrogen only, never CO₂.</strong> Designer John Rice considered CO₂ a “dirty gas”: the Angel's miniaturized components can't withstand CO₂'s impurities or the cooling effect of expansion. Every manual states it, and the early WDP marketing built its HPA-only identity on it. Running CO₂ through an Angel is a fast track to self-destruction.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>What's the maximum velocity?</summary>
+      <div class="faq-body">
+        <p><strong>300 fps.</strong> The manuals are explicit: “Never shoot at velocities in excess of 300 FPS / 91.44 m/s.” Most fields cap at 280–290 fps anyway — chronograph before every session, and allow at least four shots for the system to re-stabilise after any velocity change.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>What gas supply does my marker need?</summary>
+      <div class="faq-body">
+        <p>Depends on the generation — see the <a href="settings.html#input-pressure">settings pressure table</a>. Short version: LED-era markers wanted a high-pressure first stage (800–850 psi per the original manual — verify with a gauge), the IR3 wanted 700 psi, and the LP-platform markers (Speed 03 onward, Angel 4, G7, Angel One) standardised on 400 psi ideal. The Speed 05/Fly 2005 generation wants 450 psi ideal and must never exceed 850 psi input.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>What battery does my Angel take?</summary>
+      <div class="faq-body">
+        <p>It changed across the line: <strong>LED/LCD</strong> — internal rechargeable NiCd pack with a charger for your vehicle's socket. <strong>IR3 / Speed 03–04 / Euro</strong> — rechargeable pack with isolator switch. <strong>Angel 4 / 4 Fly</strong> — 4.8 V pack. <strong>Speed 05 onward and Angel One</strong> — a 9 V battery (“always use a good quality fresh battery”). NiCd-era packs are the usual first restore job: memory effect and age kill them; a pack rebuild or swap is the common fix.</p>
+      </div>
+    </details>
+
+    <h2>Troubleshooting (from the manuals' fault-finding tables)</h2>
+
+    <details class="faq-item">
+      <summary>My Angel won't fire — what do I check?</summary>
+      <div class="faq-body">
+        <p>The IR3 manual's fault-finding tree, still valid for the whole platform:</p>
+        <ul>
+          <li>Is there air/nitrogen present? Is the isolator switched on?</li>
+          <li>Is the battery charged? (And is it actually charging — check the charge circuit?)</li>
+          <li>Is the marker in SAFE? The trigger switch stuck closed or not releasing?</li>
+          <li>Is the bolt jammed forward?</li>
+          <li>Is the ram snap ring too tight?</li>
+          <li>Is the LPR set correctly? Are the pneumatics working?</li>
+          <li>Is the opto trigger functioning? Is the circuit board working?</li>
+          <li>Are all connectors plugged in correctly?</li>
+        </ul>
+        <p>Work through it in order; most no-fires are supply, SAFE-mode or connector issues before they're board issues.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Why is it chopping paintballs?</summary>
+      <div class="faq-body">
+        <p>Per the manuals' checklist: is a suitable working hopper fitted? Are the eyes / C.O.P.S. switched on? Is the rate of fire set too high for your loader? Is the anti-double-ball detent present and working? Also clean the eye windows — dirt reads as “no ball” and the bolt fires into a chop. On C.O.P.S. boards, check the sensitivity level (higher level = larger detection window).</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Where are the gas leaks coming from?</summary>
+      <div class="faq-body">
+        <p>The manuals list four usual suspects: <strong>back cover, gas joints, exhaust valve, ram.</strong> Degas the marker first (always discharge in a safe direction to relieve residual pressure), then soapy-water check each in turn. Seals and exhaust valve stems are serviceable items covered in the maintenance chapters — see the <a href="maintenance.html">maintenance page</a>.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>What was the Speed 03 “shoot down” problem?</summary>
+      <div class="faq-body">
+        <p>The 03 “3PEED” shipped with the HP-model solenoid, but its new battery couldn't provide a reliable power source — producing the notorious “shoot down” behaviour. WDP revised the design for the 04 “4PEED” with a different solenoid. Collectors identify a 03 by its solenoid; otherwise the two are identical.</p>
+      </div>
+    </details>
+
+    <h2>Technology</h2>
+
+    <details class="faq-item">
+      <summary>What's the difference between C.O.P.S., Sensi and Angel Eyes?</summary>
+      <div class="faq-body">
+        <p>Three generations of anti-chop: <strong>C.O.P.S.</strong> (“Crystal-Operated Paint Sensor”) — piezoelectric breech sensor, debuted on the IR3 (2002), 20 sensitivity levels. <strong>Sensi</strong> — C.O.P.S. software upgrade from the Speed 03 that also detects balls up the feedneck; used on Speed 03/04 and the Angel 4. <strong>Angel Eyes</strong> — break-beam optical eyes, introduced on the Fly variants (4 Fly, G7 Fly, Speed 05/06) and standard on the Angel One generation. Full detail on the <a href="settings.html#anti-chop">settings page</a>.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>What is the rotobreech, and how do I open it?</summary>
+      <div class="faq-body">
+        <p>The Angel's signature rotating breech gives access to the bolt and breech for cleaning. Generation matters: <strong>pull-and-turn</strong> on most models (LED through G7), <strong>key-turn</strong> on the G7 Fly, and <strong>none</strong> on the sealed-breech SB/AR:K, which eliminated it. The V6 prototype's breech was reversed (right-opening) — the only one. Bolt removal procedures are in every manual.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>What was IntelliFeed?</summary>
+      <div class="faq-body">
+        <p>An optional WDP loader integration from the LED era: a modified ViewLoader VL2000 sold as the <strong>VL2001 IntelliFeed</strong>, whose motor was controlled through a connection to the marker's electronics so the loader responded to firing activity. An early example of marker–loader integration, years before feednecks grew com ports.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can I update the board software?</summary>
+      <div class="faq-body">
+        <p>Only on the Angel One generation: the stock board has a <strong>USB port</strong> for firmware updates (documented software version 2.7). Earlier boards' infrared port (IR3) carries settings and team sync — not firmware. There's no public update ecosystem for the pre-USB boards.</p>
+      </div>
+    </details>
+
+    <h2>History &amp; ownership</h2>
+
+    <details class="faq-item">
+      <summary>What happened to WDP / APS?</summary>
+      <div class="faq-body">
+        <p>WDP Paintball Ltd began trading as <strong>Angel Paintball Sports (APS)</strong> in 2007 and restructured. <strong>As of November 2011, APS ceased operation.</strong> The Birmingham field business continued separately and rebranded as NPF Bassetts Pole Adventure Park in 2014. No direct successor company makes Angels; the community keeps them alive.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can I still get parts for my Angel?</summary>
+      <div class="faq-body">
+        <p>Partially. Seals kits, O-rings, bolts and small pneumatics circulate through the aftermarket and community sellers; the manuals' spare-parts lists help identify items. Boards, solenoids, valves and body parts are scarce — donor markers and experienced airsmiths are the practical route. Start with the <a href="manuals.html">archives page</a> (AngelFAQ, pbmanuals, Wayback captures of the APS site) for identification and part numbers.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Were there custom / private-label Angels?</summary>
+      <div class="faq-body">
+        <p>Yes — the LED became a customizer's platform. <strong>Planet Eclipse</strong> built the Eclipse Angel LED (distinctive machining, splash anodising) early in their history; American tuner <strong>Adrenaline Paintball</strong> — which started by reworking the Angel's single-screw trigger — introduced the first four-axis-machined marker, the Adrenaline Angel LED, and the first full custom anodising. Adrenaline's guns won the 2000 NPPL Pro 10-man title with the Ironmen.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>What were the “Super Semis” and the 13 bps limit?</summary>
+      <div class="faq-body">
+        <p>After the Angel (and the Shocker) brought electro-pneumatic firing to tournaments, the industry reacted. At the 1998 International Amateur Open industry conference, John Rice joined Smart Parts, Airgun Designs and WGP to discuss firing rates and safety; the manufacturers proposed a <strong>“Super Semi” classification</strong> for markers with electronic or assisted triggers, plus an industry-wide <strong>13 balls-per-second limit</strong>. It's an important chapter in why the Angel matters.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Should I shoot a vintage Angel, or keep it as a display piece?</summary>
+      <div class="faq-body">
+        <p>Both are viable — it depends on the marker and your appetite. Mechanically, Angels are durable and serviceable (seals, bolts and pneumatics are the wear items). The weak points today are electronics: NiCd packs, boards, solenoids and eye sensors. A restored LP-era marker (Speed 05/06, Angel One) with fresh seals, a 9V and clean eyes is a genuinely playable marker; a pristine LED or V6 is better left for the shelf. Whatever you choose: chronograph it, never exceed 300 fps, and have pneumatic work done by a qualified airsmith.</p>
+      </div>
+    </details>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-brand">ANGEL//ARCHIVE</p>
+    <div class="sources">
+      <h4>Sources</h4>
+      <p>IR3 manual fault-finding tables · LED / Speed / Euro / Angel 4 / Fly / G7 / Angel One manuals (archive copies, <a href="manuals.html">manuals page</a>) · Wikipedia: <em>Angel (paintball gun)</em>, <em>WDP (company)</em> · WikiPaintball: <em>Angel LED</em> · <a href="https://uk.adrenaline.shop/pages/our-company">Adrenaline company history</a>.</p>
+    </div>
+    <p>An unofficial, fan-maintained documentation project for the WDP / APS Angel paintball markers. Not affiliated with WDP Paintball Ltd, Angel Paintball Sports, or any successor company. Manufacturer manuals remain the property of WDP/APS; the copies hosted in the manuals/ folder were supplied by an archive contributor for preservation.</p>
+    <p class="footer-meta">STATIC SITE · NO BUILD STEP · GITHUB PAGES READY · LAST RESEARCH PASS: DEC 2026</p>
+  </div>
+</footer>
+
+<script src="js/search-index.js"></script>
+<script src="js/search.js"></script>
+</body>
+</html>

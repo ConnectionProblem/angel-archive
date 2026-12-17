@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings &amp; Tuning — Angel Archive</title>
+<meta name="description" content="Angel settings guide: input pressures per generation, dwell ranges and defaults, velocity limits, LPR/volumizer adjustment, C.O.P.S./Sensi/Angel Eyes, ramp and breakout modes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c0c0f'/%3E%3Ctext x='32' y='47' font-family='Arial Black,Arial' font-size='42' font-weight='900' fill='%23c8ff00' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">ANGEL<span>//</span>ARCHIVE <em class="brand-sub">WDP · APS · 1997–2011</em></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="history.html">History</a>
+      <a href="models.html">Models</a>
+      <a href="custom.html">Custom</a>
+      <a href="boards.html">Boards</a>
+      <a href="manuals.html">Manuals</a>
+      <a href="settings.html" aria-current="page">Settings</a>
+      <a href="faq.html">FAQ</a>
+      <a href="maintenance.html">Maintenance</a>
+    </nav>
+    <div class="searchbox">
+      <input id="site-search" type="search" placeholder="Search…" autocomplete="off" aria-label="Search the archive">
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a><span class="sep">/</span>Settings</p>
+
+    <div class="page-head">
+      <p class="kicker">Dial it in · from the original manuals</p>
+      <h1>Settings &amp; tuning</h1>
+      <p class="lede">Every figure below is quoted from a surviving WDP/APS operator's manual — pressures, dwell ranges, factory defaults and menu behaviour. Where generations disagree, the table tells you which marker said what.</p>
+    </div>
+
+    <div class="warn">
+      <strong>Golden rules (every manual, every generation):</strong> air or nitrogen only —
+      <strong>never CO₂</strong> · never exceed <strong>300 fps</strong> · eye/face/ear protection
+      always · treat every marker as loaded · keep it switched off until ready to shoot. Always
+      discharge the marker in a safe direction to relieve residual pressure before removing the
+      first stage or doing maintenance.
+    </div>
+
+    <h2 id="input-pressure">Input pressure by generation</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Model</th><th>Ideal input</th><th>Limits / notes</th><th>Source manual</th></tr></thead>
+        <tbody>
+          <tr><td>Angel LED (1997)</td><td class="num">800–850 psi (55–59 bar)</td><td>High-pressure era; early manuals carry inconsistent psi/bar annotations — confirm settings with a gauge.</td><td>LED owner's manual</td></tr>
+          <tr><td>Angel LCD (1999)</td><td class="num">800–850 psi (55–59 bar)</td><td>Same high-pressure era as the LED; settings live in non-volatile memory and survive a flat battery.</td><td>LCD manual</td></tr>
+          <tr><td>Angel IR3 (c. 2002)</td><td class="num">700 psi (48 bar)</td><td>Use a suitable first stage such as the Angel A.I.R.</td><td>IR3 manual</td></tr>
+          <tr><td>Speed 03/04 · Euro · A4 · G7 · A1</td><td class="num">400 psi (27.5 bar)</td><td>The LP platform standard. Mini-reg can be deleted only for a high-flow, well-regulating first stage.</td><td>Speed / Euro / A4 / G7 / One manuals</td></tr>
+          <tr><td>Speed 05 / Fly 2005</td><td class="num">450 psi ideal</td><td><strong>Do not exceed 850 psi (58 bar) input</strong> — watch high-pressure systems rated at 850 psi.</td><td>Fly 2005 manual</td></tr>
+          <tr><td>AR:K / A1 Fly Sb (c. 2010–11)</td><td class="num">450 psi ideal · 850 psi (58 bar) max</td><td>Dovetail ASA rail lets the ASA slide for fine positioning; the manual's safety line is 850 psi input maximum.</td><td>AR-K / A1 Fly Sb manuals</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>LPR &amp; volumizers</h2>
+    <ul>
+      <li><strong>LPR (low-pressure regulator):</strong> controls the pneumatic cycle; sits in the left-hand chamber at the front of the body. LED-era adjustment is by shims — each shim ≈ 2.5 psi (0.17 bar), target 80–90 psi. G7-era spec: 65 psi (4.5 bar) output at 350 psi at the second stage. Later manuals include an LPR pressure test.</li>
+      <li><strong>Volumizers:</strong> front-mounted accessories that trim working pressure for specific performance. The Euro/Fly volumizer drops working pressure to roughly 150 psi; the Angel 4 offered three volumizer sizes.</li>
+      <li><strong>Mini-reg:</strong> the marker's internal second stage, controlling velocity and gas pressure. Thread interface follows ASTM industry standards.</li>
+    </ul>
+
+    <h2>Velocity</h2>
+    <ul>
+      <li>Maximum <strong>300 fps</strong> — the manuals are explicit: never shoot above it. Chronograph before every session.</li>
+      <li>LED-era adjustment: screw on the front grip, <strong>3 mm Allen key</strong>; clockwise to decrease. <strong>Allow at least four shots</strong> after any change for the system to re-stabilise at the new regulated pressure.</li>
+      <li>Later platforms adjust velocity via the front regulator/mini-reg per their manual procedure.</li>
+    </ul>
+
+    <h2>Dwell</h2>
+    <p>
+      Dwell is valve opening time. Per the manuals: <strong>longer dwell</strong> uses more gas,
+      generates more noise and pressure variables, but tolerates poor paint, temperature and
+      pressure variation better. <strong>Shorter dwell</strong> saves gas and quietes the marker but
+      is less forgiving. WDP generally recommended adjusting only to fine-tune for specific
+      accessories.
+    </p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Generation</th><th>Range</th><th>Default / notes</th></tr></thead>
+        <tbody>
+          <tr><td>Speed 03/04 (LED menus)</td><td class="num">8–19 ms</td><td>Menu steps include 8 / 12 / 19 ms.</td></tr>
+          <tr><td>Euro Speed</td><td class="num">7–18 ms</td><td>Internal menus: factory default, dwell, trigger offset, mode.</td></tr>
+          <tr><td>Speed 05 / 06</td><td class="num">7–12 ms</td><td>Internal LED menus; the manual's rule: longer dwell uses more gas, shorter dwell is less tolerant of poor paint.</td></tr>
+          <tr><td>IR3 · Angel 4 · G7 · Fly</td><td class="num">10–24 ms</td><td>Some boards: “no external access” — dwell set internally only.</td></tr>
+          <tr><td>Angel One / A1 Fly</td><td class="num">6–15 ms (0.5 ms steps)</td><td>Factory default <strong>11 ms</strong>; dwell options gated by an internal lock button.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Angel One factory defaults</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Setting</th><th>Default</th></tr></thead>
+        <tbody>
+          <tr><td>Mode</td><td class="num">Semi</td></tr>
+          <tr><td>Soft breakout / hard breakout</td><td class="num">10 s / 10 s</td></tr>
+          <tr><td>Soft ramp / hard ramp</td><td class="num">start delay 4 shots · kick-in 5 bps · drop-out 4 bps</td></tr>
+          <tr><td>Dwell</td><td class="num">11 ms</td></tr>
+          <tr><td>MROF — eyes on</td><td class="num">unlimited</td></tr>
+          <tr><td>MROF — eyes off</td><td class="num">15 bps</td></tr>
+          <tr><td>Anti-bolt-stick (ABS)</td><td class="num">20 levels (0.25–5 ms)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      <strong>ABS explained:</strong> anti-bolt-stick raises dwell for the first two shots if the
+      marker has been inactive for 15 seconds, overcoming static friction — 20 adjustment levels
+      from 0.25 to 5 ms.
+    </p>
+
+    <h2>Firing modes</h2>
+    <p>
+      The Angel One manual lists the full mode tree: <strong>PSP, Millennium, XBall/NXL, CFOA,
+      Full Auto, Demo, Custom, Semi, Breakout, Soft breakout, Hard breakout, Ramp</strong>.
+      Earlier boards offered semi plus preset ramping, league and custom modes; ramp behaviour is
+      defined by start delay (shots), kick-in (bps) and drop-out (bps). The Fly 2005 generation
+      added <strong>tournament lock</strong>, paint-type selection and shot-percentage filtering.
+    </p>
+
+    <h2 id="anti-chop">Anti-chop systems: C.O.P.S. → Sensi → Angel Eyes</h2>
+    <ul>
+      <li><strong>C.O.P.S.</strong> (“Crystal-Operated Paint Sensor”, IR3, 2002): piezoelectric sensor in the breech detects a ball before firing. Sensitivity in 20 levels — level 1 = smallest window (more chops), level 20 = largest window. T.C.O.P.S. test function in internal menus.</li>
+      <li><strong>Sensi</strong> (Speed 03 onward, Angel 4): C.O.P.S. software upgrade that also detects additional balls up the feedneck. Sensi test &amp; replacement procedures in the manuals.</li>
+      <li><strong>Angel Eyes</strong> (4 Fly, G7, Speed 05/06, A1 onward): break-beam optical eyes. Loader timing classes let the eyes adapt to your loader: <code>STD</code> = 9V agitator, <code>MED</code> = 12–18V agitator, <code>FAST</code> = force-fed, <code>SFAST</code> = fast force-fed. Eyes-on/off switching from the board; with eyes on, MROF limits are removed (fire as fast as the loader allows); eyes-off caps MROF (A1 default: 15 bps).</li>
+      <li><strong>Eye care:</strong> clean the eye windows regularly; every late-era board has an Angel Eye test (pass/fail) and the manuals include sensor removal/replacement and ribbon-removal procedures.</li>
+    </ul>
+
+    <h2>IR team sync (IR3)</h2>
+    <p>
+      In SAFE mode, one marker's settings can be <strong>sent</strong> to or <strong>fetched</strong>
+      from another over infrared — dial in once, beam it to the squad. PIN locking/unlocking keeps
+      tournament configurations private. (Note: the IR port carries settings, not firmware; the
+      Angel One's USB port is the platform's only documented firmware-update path — software v2.7.)
+    </p>
+
+    <h2>A sensible tuning order</h2>
+    <ol>
+      <li><strong>Chrono first.</strong> Set velocity to your field limit (≤300 fps, always). Allow four shots to re-stabilise after changes.</li>
+      <li><strong>Supply pressure.</strong> First stage per the table above for your generation; confirm with a gauge.</li>
+      <li><strong>LPR.</strong> Set per manual (shims on LED-era; 65 psi spec on G7-era) before touching the board.</li>
+      <li><strong>Dwell.</strong> Start at factory default (11 ms on A1). Shorten for gas savings and noise; lengthen only if you're choppy or running cold/dirty paint.</li>
+      <li><strong>MROF.</strong> Set to what your loader can actually feed — not beyond it.</li>
+      <li><strong>Eyes/sensor.</strong> Eyes on, correct loader class, sensitivity per conditions (C.O.P.S. levels or eye calibration).</li>
+      <li><strong>Fine-tune:</strong> trigger offset, de-bounce, ABS (if your board has it), ramp/breakout to your play style. Tournament-lock the board after big events.</li>
+    </ol>
+
+    <div class="note">
+      <strong>Disclaimer:</strong> these are historical factory specifications reproduced for
+      preservation and restoration. Always confirm against the manual for your specific marker, and
+      have pneumatic work done by a qualified airsmith. Pressures and settings that drift with age
+      are the owner's responsibility to verify.
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-brand">ANGEL//ARCHIVE</p>
+    <div class="sources">
+      <h4>Sources</h4>
+      <p>Extracted from the WDP/APS operator's manuals held as archive copies (see the <a href="manuals.html">manuals page</a>). Service intervals and figures: always defer to your own marker's manual.</p>
+    </div>
+    <p>An unofficial, fan-maintained documentation project for the WDP / APS Angel paintball markers. Not affiliated with WDP Paintball Ltd, Angel Paintball Sports, or any successor company. Manufacturer manuals remain the property of WDP/APS; the copies hosted in the manuals/ folder were supplied by an archive contributor for preservation.</p>
+    <p class="footer-meta">STATIC SITE · NO BUILD STEP · GITHUB PAGES READY · LAST RESEARCH PASS: DEC 2026</p>
+  </div>
+</footer>
+
+<script src="js/search-index.js"></script>
+<script src="js/search.js"></script>
+</body>
+</html>
