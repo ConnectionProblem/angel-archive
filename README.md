@@ -13,6 +13,8 @@ Plain static HTML/CSS/JS — no build step, no dependencies. Works on GitHub Pag
 | `history.html` | Company + product timeline (WDP → APS) |
 | `models.html` | Full model index with era grouping + comparison table + private-label & custom variants inline per generation (Eclipse, Adrenaline, Ripper, Cobra, Gat…) |
 | `boards.html` | Board & electronics library: aftermarket boards/chips filed by generation |
+| `notes.html` | Field notes: owner-contributed cross-model notes (grip-frame fitment first entry) |
+| `images/` | Photo assets for field notes |
 | `models/*.html` | One page per model family (V6, LED, LCD, IR3, Speed, A4, G7, A1, AR:K/SB) |
 | `manuals.html` | Manual library (archive copies hosted in `manuals/`) + community archives |
 | `manuals/` | WDP/APS operator's manuals + G7 Fly insert, supplied by an archive contributor |

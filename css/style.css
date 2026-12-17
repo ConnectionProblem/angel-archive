@@ -584,6 +584,33 @@ td.num { font-family: var(--font-mono); color: var(--lime); white-space: nowrap;
   text-transform: uppercase;
 }
 
+.note-entry { margin: 2em 0; }
+.chip-row { display: flex; gap: .5em; flex-wrap: wrap; margin: 0 0 .8em; }
+.chip {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: .72rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: .25em .8em;
+  text-decoration: none;
+}
+.chip:hover { color: var(--lime); border-color: var(--lime); }
+.note-figure { margin: 1.4em 0; }
+.note-figure img { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+.note-figure figcaption { font-size: .82rem; color: var(--ink-dim); margin-top: .5em; }
+.credit { font-size: .85rem; color: var(--ink-dim); margin-top: 1.2em; }
+
+.footer-cta { margin: 0 0 16px; font-size: .95rem; }
+.footer-cta a {
+  color: var(--lime);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(200, 255, 0, .4);
+}
+.footer-cta a:hover { border-bottom-color: var(--lime); }
+
 .table-scroll th[scope="rowgroup"], tr.gen-row th {
   background: var(--panel2);
   color: var(--lime);

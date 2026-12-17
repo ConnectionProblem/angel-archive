@@ -21,6 +21,12 @@ window.SEARCH_INDEX = [
     b: "Full model index organised into six generations in archive order: Gen 1 V6 + LED; Gen 2 LCD; Gen 3 IR3 + Speed 03/04; Gen 4 Angel 4 + Speed 05 + Euro Speed (archive correction; thread lists Euro with IR3) + 4 Fly; Gen 5 G7 + G7 Fly + Speed 06; Gen 6 Angel One + One Fly + Fly SE + AR:K/SB. Each generation section lists its production models plus the private-label and custom lines filed inline under it (variant tables incl. Pump Scout thread families, plus documented examples in prose: Eclipse, Adrenaline, Ripper, Master Tech, Joy Division, Cobra, Gat). Generation comparison table: display, anti-chop, battery, input pressure, dwell range per model."
   },
   {
+    t: "Field notes",
+    u: "notes.html",
+    tags: "notes field notes grip frames 45 degree compatibility speed 05 06 g7 gat fitment screw hole owner contributed gil blanchette cross-model",
+    b: "Field notes: owner-contributed notes that span models. First note — 45° grip frames: Speed 05/06 vs G7, by Gil Blanchette: the Speed frames stand at the same height and the G7 is shorter; G7 Fly grips fitted to all three line up on the top screw but the bottom screw hole doesn't line up on the Speed frames; rear view with Gat / 06 Speed grips confirms the G7 is shorter. Bottom line: grip frames are generation-specific — fit the frame to the generation. Photos hosted in images/.",
+  },
+  {
     t: "Boards & Electronics",
     u: "boards.html",
     tags: "boards electronics chip programming predator virtue musashi tadao mojo hyperdrive lucky ace gabriel frm panther morlock v3 v4 oled schematic lcd board generation fitment dip switch firing modes ramping psp nxl eyes training demo",
