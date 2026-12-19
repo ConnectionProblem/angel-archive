@@ -16,11 +16,15 @@ Plain static HTML/CSS/JS — no build step, no dependencies. Works on GitHub Pag
 | `notes.html` | Field notes: owner-contributed cross-model notes (grip-frame fitment first entry) |
 | `images/` | Photo assets for field notes |
 | `models/*.html` | One page per model family (V6, LED, LCD, IR3, Speed, A4, G7, A1, AR:K/SB) |
-| `manuals.html` | Manual library (archive copies hosted in `manuals/`) + community archives |
-| `manuals/` | WDP/APS operator's manuals + G7 Fly insert, supplied by an archive contributor |
-| `manuals/boards/` | Aftermarket board, chip & programming manuals (Predator, Virtue, Musashi/Tadao, MOJO, Hyperdrive, Lucky Ace) |
-| `manuals/service/` | Troubleshooting & service docs (A1 leak diagnosis, lube card, air flow, LED FAQ, battery build, step-by-step, gas paths) |
-| `manuals/aftermarket/` | Aftermarket parts docs (Evolve valves, Eclipse blade frame, A.I.R. regulator, cheek template) |
+| `manuals.html` | Manual library — links to the 53 archive copies hosted as GitHub Release assets + community archives |
+| `data/specs.json` | Single source for every pressure/timing figure rendered into settings + models |
+| `tools/verify_site.py` | Site checks: links, anchors, nav, chrome, tables, headings, images, sitemap |
+| `tools/build_chrome.py` | Stamps the shared nav + footer tail into every page |
+| `tools/gen_search_index.py` | Rebuilds the search index from page content |
+| `tools/gen_specs.py` | Renders the spec tables from `data/specs.json` |
+| `.github/workflows/verify.yml` | CI: runs the checks and generated-file drift tests on push/PR |
+| `404.html`, `robots.txt`, `sitemap.xml` | Not-found page, crawler policy, page index |
+| `images/og-card.png` | Social card used by the OG/Twitter tags |
 | `settings.html` | Settings & tuning guide (pressures, dwell, velocity, eyes, modes) |
 | `faq.html` | Common questions, built from the manuals' fault-finding sections |
 | `maintenance.html` | Maintenance guide summarized from the operator's manuals |
@@ -63,15 +67,28 @@ python -m http.server 8080
 
 ## Contributing
 
-Everything is hand-written HTML — edit a page, commit, push. To add a page to search,
-append an entry to `js/search-index.js` (`t` = title, `u` = URL relative to site root,
-`tags` = keywords, `b` = searchable body text).
+Everything is hand-written HTML — edit a page, commit, push. After edits run:
+
+```bash
+python tools/verify_site.py .          # links, anchors, nav, chrome, tables, headings, sitemap
+python tools/gen_search_index.py .     # refresh search bodies from page content
+python tools/gen_specs.py              # re-render the spec tables from data/specs.json
+python tools/build_chrome.py           # re-stamp nav + footer tail
+```
+
+Search entries are generated: curated `tags` survive regeneration, bodies come from
+the pages. CI (`.github/workflows/verify.yml`) runs all four in `--check` mode and
+fails on drift.
 
 ## Notes & disclaimers
 
 - Unofficial fan project. Not affiliated with WDP Paintball Ltd, Angel Paintball
   Sports, or any successor company.
-- Manufacturer manuals are the property of WDP/APS; the copies in `manuals/` were
-  supplied by an archive contributor for preservation and remain their property.
+- Manufacturer manuals are the property of WDP/APS and their respective aftermarket
+  manufacturers. The 53 archive copies live as **release assets** on the
+  [manual-library release](https://github.com/ConnectionProblem/angel-archive/releases/tag/manual-library),
+  keeping the repository itself small; they were supplied by an archive contributor.
+- Numbers shown on `settings.html` and `models.html` are generated from
+  `data/specs.json` — edit the JSON, then run `python tools/gen_specs.py`.
 - Specs quoted on each page come from the original operator's manuals and period
   sources; page footers list sources. Figures marked “circa” are approximate.

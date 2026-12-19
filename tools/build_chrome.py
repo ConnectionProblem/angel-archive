@@ -35,8 +35,9 @@ CTA = ('    <p class="footer-cta">Spotted a fix, a manual, a field note or a mis
 
 DISCLAIMER = ('    <p>An unofficial, fan-maintained documentation project for the WDP / APS Angel '
               'paintball markers. Not affiliated with WDP Paintball Ltd, Angel Paintball Sports, or any '
-              'successor company. Manufacturer manuals remain the property of WDP/APS; the copies hosted '
-              'in the manuals/ folder were supplied by an archive contributor for preservation.</p>')
+              'successor company. Manuals remain the property of WDP/APS and their respective aftermarket '
+              'manufacturers; the copies linked here were supplied by an archive contributor and are '
+              'hosted as release assets on the project\'s GitHub repository.</p>')
 
 META = ('    <p class="footer-meta">STATIC SITE · NO BUILD STEP · GITHUB PAGES READY · '
         'LAST RESEARCH PASS: DEC 2026</p>')
