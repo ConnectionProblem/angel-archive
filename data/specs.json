@@ -1,0 +1,274 @@
+{
+  "_note": "Single source for the pressure/timing figures on settings.html and models.html. Edit here, then run tools/gen_specs.py.",
+  "settings_groups": [
+    {
+      "label": "V6 / LED · 1996–97",
+      "rows": [
+        {
+          "name": "V6 / LED (1996–97)",
+          "hpr": "800–850 psi",
+          "lpr": "80–90 psi",
+          "dwell": "No dwell adjustment in the manual",
+          "notes": "The prototype generation carried the V6 name before the 1999 LED rename; no surviving V6 figures. High-pressure era; early manuals carry inconsistent pressure annotations — confirm settings with a gauge."
+        }
+      ]
+    },
+    {
+      "label": "LCD · 1999",
+      "rows": [
+        {
+          "name": "Angel LCD (1999)",
+          "hpr": "800–850 psi",
+          "lpr": "Not stated in the surviving manual",
+          "dwell": "10–24 ms · optimum 14 ms (internal menu)",
+          "notes": "Settings live in non-volatile memory and survive a flat battery."
+        }
+      ]
+    },
+    {
+      "label": "IR3 / Speed 03–04 · c. 2002–04",
+      "rows": [
+        {
+          "name": "Angel IR3 (c. 2002)",
+          "hpr": "700 psi",
+          "lpr": "95 psi @ 500 psi second stage",
+          "dwell": "10–24 ms",
+          "notes": "C.O.P.S. 20 sensitivity levels; use a first stage such as the Angel A.I.R."
+        },
+        {
+          "name": "Speed 03 / 04 (2003–04)",
+          "hpr": "400 psi",
+          "lpr": "82 psi @ 350 psi second stage",
+          "dwell": "8–19 ms",
+          "notes": "The LP platform standard begins here; Sensi feed detection."
+        }
+      ]
+    },
+    {
+      "label": "A4 family / Speed 05 / Euro · 2004–05",
+      "rows": [
+        {
+          "name": "Angel 4 / 4 Fly (2004–05)",
+          "hpr": "400 psi",
+          "lpr": "82 psi @ 350 psi second stage",
+          "dwell": "10–24 ms",
+          "notes": "Mini-reg deletable only for a high-flow, well-regulating first stage; A4 offered three volumizer sizes."
+        },
+        {
+          "name": "Euro Speed (2004)",
+          "hpr": "400 psi",
+          "lpr": "82 psi @ 350 psi second stage",
+          "dwell": "7–18 ms",
+          "notes": "Volumizer option (~150 psi working pressure)."
+        },
+        {
+          "name": "Speed 05 (2005)",
+          "hpr": "450 psi",
+          "lpr": "No LPR section in the manual",
+          "dwell": "7–12 ms",
+          "notes": "PP3 9V battery; internal menus incl. loader type and battery status."
+        }
+      ]
+    },
+    {
+      "label": "G7 family / Speed 06 · 2005–06",
+      "rows": [
+        {
+          "name": "G7 / G7 Fly (2005)",
+          "hpr": "400 psi",
+          "lpr": "65 psi @ 350 psi second stage",
+          "dwell": "10–24 ms",
+          "notes": "LPR pressure test included in the manual's service tools list."
+        },
+        {
+          "name": "Speed 06 (2006)",
+          "hpr": "400 psi",
+          "lpr": "No LPR section in the manual",
+          "dwell": "7–12 ms",
+          "notes": "Angel A.I.R. first stage."
+        }
+      ]
+    },
+    {
+      "label": "A1 family / AR:K &amp; Sb · 2006–11",
+      "rows": [
+        {
+          "name": "Angel One / One Fly (2006)",
+          "hpr": "400 psi",
+          "lpr": "≈ 65 psi @ 350 psi second stage",
+          "dwell": "6–15 ms · default 11 · 0.5 ms steps",
+          "notes": "ABS 20 levels; dwell options gated by an internal lock button."
+        },
+        {
+          "name": "AR:K / A1 Fly Sb (c. 2010–11)",
+          "hpr": "450 psi",
+          "lpr": "No LPR section in the manual",
+          "dwell": "Menu-adjustable with debounce on the OLED",
+          "notes": "Dovetail ASA rail lets the ASA slide for fine positioning."
+        }
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "gen": "1",
+      "model": "<a href=\"models/v6.html\">V6</a>",
+      "year": "1996",
+      "display": "—",
+      "antichop": "—",
+      "power": "—",
+      "input": "—",
+      "dwell": "—"
+    },
+    {
+      "gen": "1",
+      "model": "<a href=\"models/led.html\">LED</a>",
+      "year": "1997",
+      "display": "LED indicators",
+      "antichop": "Mechanical ADB detent",
+      "power": "NiCd rechargeable pack",
+      "input": "800–850 psi",
+      "dwell": "—"
+    },
+    {
+      "gen": "2",
+      "model": "<a href=\"models/lcd.html\">LCD</a>",
+      "year": "1999",
+      "display": "LCD screen",
+      "antichop": "Mechanical ADB detent",
+      "power": "NiCd rechargeable pack",
+      "input": "800–850 psi",
+      "dwell": "—"
+    },
+    {
+      "gen": "3",
+      "model": "<a href=\"models/ir3.html\">IR3</a>",
+      "year": "~2002",
+      "display": "LCD + IR port",
+      "antichop": "C.O.P.S. (piezo)",
+      "power": "Rechargeable pack",
+      "input": "700 psi",
+      "dwell": "10–24 ms"
+    },
+    {
+      "gen": "3",
+      "model": "<a href=\"models/speed.html#speed-03-04\">Speed 03</a>",
+      "year": "2003",
+      "display": "LED readout",
+      "antichop": "Sensi",
+      "power": "Rechargeable pack",
+      "input": "400 psi",
+      "dwell": "8–19 ms"
+    },
+    {
+      "gen": "3",
+      "model": "<a href=\"models/speed.html#speed-03-04\">Speed 04</a>",
+      "year": "2004",
+      "display": "LED readout",
+      "antichop": "Sensi",
+      "power": "Rechargeable pack",
+      "input": "400 psi",
+      "dwell": "8–19 ms"
+    },
+    {
+      "gen": "4",
+      "model": "<a href=\"models/a4.html\">Angel 4</a>",
+      "year": "2004",
+      "display": "LCD",
+      "antichop": "Sensi",
+      "power": "4.8 V pack",
+      "input": "400 psi",
+      "dwell": "10–24 ms"
+    },
+    {
+      "gen": "4",
+      "model": "<a href=\"models/speed.html#speed-05\">Speed 05</a>",
+      "year": "2005",
+      "display": "—",
+      "antichop": "Break-beam",
+      "power": "9 V",
+      "input": "450 psi",
+      "dwell": "7–12 ms"
+    },
+    {
+      "gen": "4",
+      "model": "<a href=\"models/speed.html#euro-speed\">Euro Speed</a>",
+      "year": "2004",
+      "display": "LED menus",
+      "antichop": "Break-beam (WDP-fit)",
+      "power": "—",
+      "input": "400 psi",
+      "dwell": "7–18 ms"
+    },
+    {
+      "gen": "4",
+      "model": "<a href=\"models/a4.html\">Angel 4 Fly</a>",
+      "year": "2005",
+      "display": "LCD",
+      "antichop": "Break-beam “Angel Eyes”",
+      "power": "4.8 V pack",
+      "input": "400 psi",
+      "dwell": "10–24 ms"
+    },
+    {
+      "gen": "5",
+      "model": "<a href=\"models/g7.html\">G7</a>",
+      "year": "2005",
+      "display": "Menu board",
+      "antichop": "Break-beam “Angel Eyes”",
+      "power": "Rechargeable pack",
+      "input": "400 psi",
+      "dwell": "10–24 ms"
+    },
+    {
+      "gen": "5",
+      "model": "<a href=\"models/g7.html\">G7 Fly</a>",
+      "year": "2005",
+      "display": "Menu board",
+      "antichop": "Break-beam",
+      "power": "Rechargeable pack",
+      "input": "400 psi",
+      "dwell": "—"
+    },
+    {
+      "gen": "5",
+      "model": "<a href=\"models/speed.html#speed-06\">Speed 06</a>",
+      "year": "2006",
+      "display": "—",
+      "antichop": "Break-beam",
+      "power": "9 V",
+      "input": "400 psi",
+      "dwell": "7–12 ms"
+    },
+    {
+      "gen": "6",
+      "model": "<a href=\"models/a1.html\">Angel One</a>",
+      "year": "2006",
+      "display": "OLED + control wheel",
+      "antichop": "Break-beam “Angel Eyes”",
+      "power": "9 V",
+      "input": "400 psi",
+      "dwell": "6–15 ms"
+    },
+    {
+      "gen": "6",
+      "model": "<a href=\"models/a1.html\">One Fly</a>",
+      "year": "2006",
+      "display": "OLED + control wheel",
+      "antichop": "Break-beam",
+      "power": "9 V",
+      "input": "400 psi",
+      "dwell": "6–15 ms"
+    },
+    {
+      "gen": "6",
+      "model": "<a href=\"models/sb.html\">AR:K / SB</a>",
+      "year": "~2010–11",
+      "display": "Colour OLED (MOJO board)",
+      "antichop": "Break-beam",
+      "power": "—",
+      "input": "450 psi",
+      "dwell": "—"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+name: verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Search index syntax
+        run: node --check js/search-index.js
+
+      - name: Site checks (links, anchors, nav, chrome, tables, headings, sitemap)
+        run: python tools/verify_site.py .
+
+      - name: Generated files are up to date
+        run: |
+          python tools/gen_search_index.py . --check
+          python tools/gen_specs.py --check
+          python tools/build_chrome.py --check

@@ -1,0 +1,18 @@
+# Normalize line endings: LF in the repo, whatever the OS wants on checkout.
+* text=auto
+*.html text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
+*.md   text eol=lf
+*.json text eol=lf
+*.yml  text eol=lf
+
+# Binary assets — never diff or normalize.
+*.pdf  binary
+*.jpg  binary
+*.jpeg binary
+*.png  binary
+*.psd  binary
+*.wmv  binary
+*.pptx binary
+*.doc  binary

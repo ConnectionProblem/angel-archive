@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://connectionproblem.github.io/angel-archive/sitemap.xml

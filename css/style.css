@@ -75,7 +75,7 @@ p { margin: 0 0 1em; }
 ul, ol { padding-left: 1.4em; }
 li { margin-bottom: 0.35em; }
 
-code, .mono {
+code {
   font-family: var(--font-mono);
   font-size: 0.9em;
   background: #000;
@@ -484,7 +484,7 @@ td.num { font-family: var(--font-mono); color: var(--lime); white-space: nowrap;
   margin: 20px 0;
 }
 
-.spec-box h3 { margin-top: 0; }
+.spec-box h2, .spec-box h3 { margin-top: 0; font-size: 1.25rem; }
 
 .spec-box dl {
   display: grid;
@@ -628,7 +628,7 @@ td.num { font-family: var(--font-mono); color: var(--lime); white-space: nowrap;
   padding-top: 14px;
 }
 
-.footer .sources h4 { margin-bottom: 6px; }
+.footer .sources h2, .footer .sources h3, .footer .sources h4 { margin-bottom: 6px; }
 .footer .sources p { font-size: 0.8rem; margin-bottom: 0.6em; }
 
 .footer p { max-width: 85ch; }
@@ -647,6 +647,8 @@ td.num { font-family: var(--font-mono); color: var(--lime); white-space: nowrap;
   padding: 3px 10px;
   margin: 34px 0 6px;
 }
+
+.era-label::before { content: none; }
 
 .model-nav {
   display: flex;
@@ -677,7 +679,45 @@ td.num { font-family: var(--font-mono); color: var(--lime); white-space: nowrap;
   color: var(--ink-dim);
 }
 
-.sources h4 { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.2em; color: var(--orange); text-transform: uppercase; }
+.sources h2, .sources h3, .sources h4 { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.2em; color: var(--orange); text-transform: uppercase; margin: 0 0 6px; }
+.sources h2::before, .sources h3::before { content: none; }
+
+/* visually hidden, still read by screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* keyboard-highlighted search result */
+.search-results a.is-active { background: var(--panel2); outline: 2px solid var(--lime); }
+
+/* ---------- print ---------- */
+@media print {
+  :root {
+    --bg: #fff; --bg2: #fff; --panel: #fff; --panel2: #fff;
+    --ink: #111; --ink-dim: #444; --line: #bbb;
+    --lime: #111; --orange: #111; --cyan: #111; --red: #111;
+  }
+  body { background: #fff; color: #111; }
+  .topbar, .searchbox, .model-nav, .footer-cta, .crumbs, .hero::before { display: none !important; }
+  .wrap { max-width: none; padding: 0 0.4cm; }
+  a { color: #111; text-decoration: underline; }
+  h1, h2, h3, h4 { color: #111; }
+  h2::before, h3::before { content: none; }
+  .table-scroll { overflow: visible; }
+  table { font-size: 9.5pt; width: 100%; }
+  thead { display: table-header-group; }
+  tr { break-inside: avoid; }
+  .gen-row th, .era-label { background: #eee !important; color: #111 !important; }
+  .note, .warn, .spec-box, .card { border-color: #777; box-shadow: none; background: #fff; }
+  .note-figure img { max-width: 70%; border-color: #777; }
+  .footer .sources p, .footer p { font-size: 8.5pt; }
+}
 
 /* ---------- responsive ---------- */
 
